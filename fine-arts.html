@@ -8,14 +8,21 @@
   <link rel="stylesheet" href="style.css">
   <script src="components.js" defer></script>
 </head>
-<body>
+<body class="work-page">
   <a class="skip-link" href="#main">Skip to work</a>
   <site-sidebar></site-sidebar>
-  <main id="main" class="category-page" tabindex="-1">
+  <main id="main" class="category-page project-index" tabindex="-1">
     <site-navigation></site-navigation>
     <section class="category-content" aria-labelledby="category-title">
       <h1 id="category-title">Fine Arts</h1>
-      <!-- Add work for this category here, newest first. -->
+      <div class="project-grid">
+        <article class="project-card">
+          <a href="frankenstein.html">
+            <img class="project-thumbnail" src="frankenstein/DSC05635.jpg" width="400" height="400" alt="Three fruit sculptures stitched with yarn, arranged side by side" fetchpriority="high">
+            <h2>Frankenstein</h2>
+          </a>
+        </article>
+      </div>
     </section>
   </main>
 </body>

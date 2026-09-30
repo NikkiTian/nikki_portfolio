@@ -17,19 +17,20 @@
     </nav>
   </aside>`;
   const navigationTemplate = `<nav class="category-nav" aria-label="Work categories">
-      <a href="index.html">Home</a>
-      <a href="games-concepts.html">Games/Concepts</a>
-      <a href="posters-branding.html">Posters/Branding</a>
-      <a href="sound-design.html">Sound Design</a>
-      <a href="fine-arts.html">Fine Arts</a>
-      <a href="sketches.html">Sketches</a>
+      <a href="index.html"><span>Home</span></a>
+      <a href="games-concepts.html"><span>Games/Concepts</span></a>
+      <a href="posters-branding.html"><span>Posters/Branding</span></a>
+      <a href="sound-design.html"><span>Sound Design</span></a>
+      <a href="fine-arts.html"><span>Fine Arts</span></a>
+      <a href="sketches.html"><span>Sketches</span></a>
     </nav>`;
 
   function renderNavigation(element, template) {
     element.innerHTML = template;
     const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+    const categoryPage = { 'frankenstein.html': 'fine-arts.html' }[currentPage];
     element.querySelectorAll('a[href]').forEach((link) => {
-      if (link.getAttribute('href') === currentPage) {
+      if (link.getAttribute('href') === currentPage || (element.querySelector('.category-nav') && link.getAttribute('href') === categoryPage)) {
         // The wordmark is a home link, not an active navigation item.
         if (!link.classList.contains('wordmark')) link.setAttribute('aria-current', 'page');
       }
@@ -40,6 +41,13 @@
     connectedCallback() { renderNavigation(this, sidebarTemplate); }
   });
   customElements.define('site-navigation', class extends HTMLElement {
-    connectedCallback() { renderNavigation(this, navigationTemplate); }
+    connectedCallback() {
+      // Keep the bookmarks outside containers that constrain or clip its position.
+      if (this.parentElement !== document.body) {
+        document.body.append(this);
+        return;
+      }
+      renderNavigation(this, navigationTemplate);
+    }
   });
 })();
