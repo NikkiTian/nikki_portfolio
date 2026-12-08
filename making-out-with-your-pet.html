@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Making Out with Your Pet, a Tetris game by Nikki, 2025.">
+  <title>Making Out with Your Pet &#8212; Nikki</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="components.js" defer></script>
+  <style>
+    .makingoutpet-case .game-title-image { display: block; width: 60.6%; margin: 0 auto 32px; }
+    .makingoutpet-case img { display: block; width: 100%; height: auto; }
+    .makingoutpet-case figure { margin: 32px 0; }
+    .makingoutpet-case .game-images { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+    .makingoutpet-case .game-endings { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .makingoutpet-case figcaption { margin-top: 12px; text-align: center; }
+    .makingoutpet-case .game-play { text-align: center; margin: 40px 0; }
+    .makingoutpet-case .pink-button { display: inline-block; background: var(--pink); color: var(--paper); padding: 12px 24px; border: 2px solid #000; box-shadow: 3px 3px 0 #000; }
+    .makingoutpet-case .pink-button:hover { color: var(--ink); }
+    @media (max-width: 650px) {
+      .makingoutpet-case .game-title-image { width: 100%; }
+      .makingoutpet-case .game-images:not(.game-endings) { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body class="work-page">
+  <a class="skip-link" href="#main">Skip to work</a>
+  <site-sidebar></site-sidebar>
+  <main id="main" class="project-page" tabindex="-1">
+    <site-navigation></site-navigation>
+    <article class="makingoutpet-case">
+      <h1><a href="index.html">Making Out with Your Pet,</a> 2025</h1>
+      <a class="game-title-image" href="makingoutpet/title.png" target="_blank" rel="noopener noreferrer" aria-label="View full image: Making Out with Your Pet title">
+        <img src="makingoutpet/title.png" alt="Making Out with Your Pet title screen" fetchpriority="high">
+      </a>
+            <p class="game-play"><a class="pink-button" href="https://nikkitian.itch.io/making-out-with-your-pet" target="_blank" rel="noopener noreferrer">Play on itch.io</a></p>
+
+      <p class="project-description">I made a Tetris game under the theme of BDSM. Player needs to fulfill and balance the values, toggle with the interaction buttons to unlock endings.</p>
+      <figure>
+        <div class="game-images">
+          <a href="makingoutpet/screenshots1.png" target="_blank" rel="noopener noreferrer"><img src="makingoutpet/screenshots1.png" alt="Making Out with Your Pet gameplay screenshot 1" loading="lazy"></a>
+          <a href="makingoutpet/screenshots2.png" target="_blank" rel="noopener noreferrer"><img src="makingoutpet/screenshots2.png" alt="Making Out with Your Pet gameplay screenshot 2" loading="lazy"></a>
+          <a href="makingoutpet/screenshots3.png" target="_blank" rel="noopener noreferrer"><img src="makingoutpet/screenshots3.png" alt="Making Out with Your Pet gameplay screenshot 3" loading="lazy"></a>
+        </div>
+        <figcaption>Gameplay Screenshots</figcaption>
+      </figure>
+      <figure>
+        <div class="game-images game-endings">
+          <a href="makingoutpet/good%20Ending.png" target="_blank" rel="noopener noreferrer"><img src="makingoutpet/good%20Ending.png" alt="Making Out with Your Pet good ending" loading="lazy"></a>
+          <a href="makingoutpet/bad%20Ending.png" target="_blank" rel="noopener noreferrer"><img src="makingoutpet/bad%20Ending.png" alt="Making Out with Your Pet bad ending" loading="lazy"></a>
+        </div>
+        <figcaption>Good Ending(Left) and Bad Ending(Right)</figcaption>
+      </figure>
+    </article>
+  </main>
+</body>
+</html>

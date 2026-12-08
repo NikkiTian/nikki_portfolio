@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Four Seasons, a Unity game by Nikki, October 2024.">
+  <title>Four Seasons &#8212; Nikki</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="components.js" defer></script>
+  <script src="art-slideshow.js" defer></script>
+  <style>
+    .four-seasons-case button { font: inherit; background: var(--yellow); color: var(--ink); border: 0; padding: 8px 12px; cursor: pointer; }
+    .four-seasons-case button:focus-visible, .four-seasons-case .art-slides:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+    .four-seasons-case .game-play { text-align: center; margin: 40px 0; }
+    .four-seasons-case .pink-button { display: inline-block; background: var(--blue); color: var(--paper); padding: 12px 24px; border: 2px solid #000; box-shadow: 3px 3px 0 #000; }
+    .four-seasons-case .pink-button:hover { color: var(--ink); }
+    .four-seasons-case .project-video { display: block; width: 100%; max-width: 960px; aspect-ratio: 16 / 9; border: 0; margin: 40px auto 0; }
+  </style>
+</head>
+<body class="work-page">
+  <a class="skip-link" href="#main">Skip to work</a>
+  <site-sidebar></site-sidebar>
+  <main id="main" class="project-page" tabindex="-1">
+    <site-navigation></site-navigation>
+    <article class="four-seasons-case">
+      <h1><a href="index.html">Four Seasons, October 2024</a></h1>
+      <section class="art-slideshow" aria-label="Four Seasons screenshots" aria-roledescription="carousel" tabindex="0">
+        <div class="art-slides" id="season-slides" tabindex="0" aria-label="Screenshots; swipe or scroll horizontally to explore">
+          <a class="art-slide" href="Four%20Seasons/car-1.png" target="_blank" rel="noopener noreferrer" aria-label="View Four Seasons screenshot 1"><img src="Four%20Seasons/car-1.png" alt="Four Seasons screenshot 1" fetchpriority="high"></a>
+          <a class="art-slide" href="Four%20Seasons/car-2.png" target="_blank" rel="noopener noreferrer" aria-label="View Four Seasons screenshot 2"><img src="Four%20Seasons/car-2.png" alt="Four Seasons screenshot 2" loading="lazy"></a>
+          <a class="art-slide" href="Four%20Seasons/car-3.png" target="_blank" rel="noopener noreferrer" aria-label="View Four Seasons screenshot 3"><img src="Four%20Seasons/car-3.png" alt="Four Seasons screenshot 3" loading="lazy"></a>
+          <a class="art-slide" href="Four%20Seasons/car-4.png" target="_blank" rel="noopener noreferrer" aria-label="View Four Seasons screenshot 4"><img src="Four%20Seasons/car-4.png" alt="Four Seasons screenshot 4" loading="lazy"></a>
+          <a class="art-slide" href="Four%20Seasons/car-5.png" target="_blank" rel="noopener noreferrer" aria-label="View Four Seasons screenshot 5"><img src="Four%20Seasons/car-5.png" alt="Four Seasons screenshot 5" loading="lazy"></a>
+        </div>
+        <div class="art-slide-controls" hidden>
+          <button type="button" data-step="-1" aria-controls="season-slides" aria-label="Previous screenshot"><span aria-hidden="true">&#8592;</span></button>
+          <span class="art-slide-status" hidden aria-live="off" aria-atomic="true">1 / 5</span>
+          <button type="button" data-step="1" aria-controls="season-slides" aria-label="Next screenshot"><span aria-hidden="true">&#8594;</span></button>
+        </div>
+      </section>
+      <p class="mobile-caption">Made with Unity. Found footages are being edited through Adobe Photoshop</p>
+      <p class="game-play"><a class="pink-button" href="https://nikkitian.itch.io/fourseasons" target="_blank" rel="noopener noreferrer">click here to PLAY on itch.io</a></p>
+      <iframe class="project-video" src="https://www.youtube.com/embed/VMDQscMbdqI" title="Four Seasons video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </article>
+  </main>
+</body>
+</html>

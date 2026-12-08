@@ -17,20 +17,51 @@
     </nav>
   </aside>`;
   const navigationTemplate = `<nav class="category-nav" aria-label="Work categories">
-      <a href="index.html"><span>Home</span></a>
-      <a href="games-concepts.html"><span>Games/Concepts</span></a>
-      <a href="posters-branding.html"><span>Posters/Branding</span></a>
-      <a href="sound-design.html"><span>Sound Design</span></a>
-      <a href="fine-arts.html"><span>Fine Arts</span></a>
-      <a href="sketches.html"><span>Sketches</span></a>
+      <a href="index.html?category=game-design" data-category="Game Design"><span>Game Design</span></a>
+      <a href="index.html?category=web-design-development" data-category="Web Design &amp; Development"><span>Web Design &amp; Development</span></a>
+      <a href="index.html?category=creative-coding" data-category="Creative Coding"><span>Creative Coding</span></a>
+      <a href="index.html?category=branding-marketing" data-category="Branding/Marketing"><span>Branding/Marketing</span></a>
+      <a href="index.html?category=visual-design" data-category="Visual Design"><span>Visual Design</span></a>
+      <a href="index.html?category=fine-arts" data-category="Fine Arts"><span>Fine Arts</span></a>
+      <a href="index.html?category=sound-design" data-category="Sound Design"><span>Sound Design</span></a>
     </nav>`;
 
   function renderNavigation(element, template) {
     element.innerHTML = template;
     const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-    const categoryPage = { 'frankenstein.html': 'fine-arts.html' }[currentPage];
+    const category = ['index.html', 'explore.html'].includes(currentPage)
+      ? new URLSearchParams(window.location.search).get('category')
+      : {
+        'gallery-inventory.html': 'web-design-development',
+        'creative-coding.html': 'creative-coding',
+        'frankenstein.html': 'fine-arts',
+        'picnic.html': 'fine-arts',
+        'dangled-dreams.html': 'fine-arts',
+        'stranded.html': 'fine-arts',
+        'the-best-thing-i-could-have.html': 'fine-arts',
+        'my-body-when-i-walk.html': 'fine-arts',
+        'zhu-instagram.html': 'fine-arts',
+        'fine-arts.html': 'fine-arts',
+        'sound-design.html': 'sound-design',
+        'games-concepts.html': 'game-design',
+        'making-out-with-your-pet.html': 'game-design',
+        'a-sorry-place.html': 'game-design',
+        'four-seasons.html': 'game-design',
+        'kira.html': 'game-design',
+        'paradox.html': 'game-design',
+        'call-of-nature.html': 'game-design',
+        'memo.html': 'game-design',
+        'branding-mabvi.html': 'branding-marketing',
+        'vermilion.html': 'branding-marketing',
+        'atayal-zine.html': 'visual-design',
+        'water-zine.html': 'visual-design',
+        'posters-branding.html': 'visual-design',
+        'sketches.html': 'visual-design',
+      }[currentPage];
     element.querySelectorAll('a[href]').forEach((link) => {
-      if (link.getAttribute('href') === currentPage || (element.querySelector('.category-nav') && link.getAttribute('href') === categoryPage)) {
+      const matchesCategory = link.hasAttribute('data-category')
+        && new URL(link.href).searchParams.get('category') === category;
+      if (link.getAttribute('href') === currentPage || matchesCategory) {
         // The wordmark is a home link, not an active navigation item.
         if (!link.classList.contains('wordmark')) link.setAttribute('aria-current', 'page');
       }
