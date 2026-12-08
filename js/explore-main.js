@@ -1,6 +1,6 @@
 import { loadProjects } from './project-data.js';
 import { filterProjects } from './project-search.js';
-import { renderCategories, renderProjects, readCategoryTags, markCategoryTags } from './project-view.js';
+import { createOptions, createCard, readCategoryTags } from './project-view.js';
 
 const form = document.querySelector('#explore-controls');
 const fields = document.querySelector('#explore-fields');
@@ -12,29 +12,54 @@ const retry = document.querySelector('#explore-retry');
 let projects = [];
 await customElements.whenDefined('site-navigation');
 const tags = readCategoryTags(document.querySelector('.category-nav'));
-const originalCards = new Map(Array.from(results.children).map((card) => [
-  card.querySelector('a[href]')?.getAttribute('href'), card,
-]));
+const originalCards = {};
+for (const card of results.children) {
+  const url = card.querySelector('a').getAttribute('href');
+  originalCards[url] = card;
+}
 
 function updateResults() {
   const visible = filterProjects(projects, search.value, category.value);
-  const count = renderProjects(results, visible, originalCards);
-  markCategoryTags(tags, category.value);
-  status.textContent = count
-    ? `${count} of ${projects.length} projects`
-    : 'No projects match. Try another search or category.';
+  results.replaceChildren();
+  for (const project of visible) {
+    let card = originalCards[project.url];
+    if (!card) {
+      card = createCard(document, project);
+    }
+    results.append(card);
+  }
+  for (const tag of tags) {
+    if (tag.label === category.value) {
+      tag.link.setAttribute('aria-current', 'page');
+    } else {
+      tag.link.removeAttribute('aria-current');
+    }
+  }
+  if (visible.length > 0) {
+    status.textContent = `${visible.length} of ${projects.length} projects`;
+  } else {
+    status.textContent = 'No projects match. Try another search or category.';
+  }
 }
 
 function restoreCategory() {
   const slug = new URLSearchParams(window.location.search).get('category');
-  category.value = tags.find((tag) => tag.slug === slug)?.label || '';
+  category.value = '';
+  for (const tag of tags) {
+    if (tag.slug === slug) {
+      category.value = tag.label;
+    }
+  }
 }
 
 function saveCategory() {
   const url = new URL(window.location.href);
-  const tag = tags.find((tag) => tag.label === category.value);
-  if (tag) url.searchParams.set('category', tag.slug);
-  else url.searchParams.delete('category');
+  url.searchParams.delete('category');
+  for (const tag of tags) {
+    if (tag.label === category.value) {
+      url.searchParams.set('category', tag.slug);
+    }
+  }
   window.history.pushState(null, '', url);
   updateResults();
 }
@@ -45,8 +70,12 @@ async function initialize() {
   results.setAttribute('aria-busy', 'true');
   status.textContent = 'Loading projects…';
   try {
-    projects = await loadProjects(new URL('./data/projects.json', document.baseURI));
-    renderCategories(category, tags.map((tag) => tag.label));
+    projects = await loadProjects(new URL('./data/projects.json', document.baseURI), fetch);
+    category.replaceChildren();
+    const options = createOptions(document, tags);
+    for (const option of options) {
+      category.append(option);
+    }
     restoreCategory();
     updateResults();
     fields.disabled = false;

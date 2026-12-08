@@ -5,7 +5,6 @@
     "category": "Web Design & Development",
     "url": "gallery-inventory.html",
     "image": "GalleryInventoryWeb/Laptop-Mockup-Graphics-725081-1.jpg",
-    "alt": "Onishi Gallery inventory interface on a laptop beside a printed price list",
     "year": "2026"
   },
   {
@@ -14,7 +13,6 @@
     "category": "Creative Coding",
     "url": "creative-coding.html",
     "image": "CreativeCodingWebsite/main.png",
-    "alt": "Creative coding website with colorful interactive objects on a tree and a list of coding projects",
     "year": "2024-2026"
   },
   {
@@ -23,7 +21,6 @@
     "category": "Fine Arts",
     "url": "frankenstein.html",
     "image": "frankenstein/DSC05635.jpg",
-    "alt": "Three fruit sculptures stitched with yarn, arranged side by side",
     "year": "2024"
   },
   {
@@ -32,7 +29,6 @@
     "category": "Sound Design",
     "url": "sound-design.html#desecration-title",
     "image": "soundscapes/Desecration_Preview.jpg",
-    "alt": "Desecration sound design project preview",
     "year": "2026"
   },
   {
@@ -41,7 +37,6 @@
     "category": "Sound Design",
     "url": "sound-design.html#farmers-room-title",
     "image": "soundscapes/IMG_9863-b07fefa5f94d3d35-1024x779.jpg",
-    "alt": "Hand-drawn Farmer’s Room floor plan mapping footsteps, room sounds, and actions",
     "year": "2024"
   },
   {
@@ -50,7 +45,6 @@
     "category": "Sound Design",
     "url": "sound-design.html#a-sudden-title",
     "image": "soundscapes/-1024x711.jpg",
-    "alt": "Colorful illustration of a fish with a human face",
     "year": "2024"
   },
   {
@@ -58,8 +52,7 @@
     "title": "Making Out with Your Pet",
     "category": "Game Design",
     "url": "making-out-with-your-pet.html",
-    "image": "makingoutpet/title.png",
-    "alt": "Making Out with Your Pet title screen",
+    "image": "MakingOutPet/title.png",
     "year": "2025"
   },
   {
@@ -68,7 +61,6 @@
     "category": "Game Design",
     "url": "a-sorry-place.html",
     "image": "A%20Sorry%20Place/4.png",
-    "alt": "A Sorry Place screenshot 1",
     "year": "2025"
   },
   {
@@ -77,7 +69,6 @@
     "category": "Game Design",
     "url": "four-seasons.html",
     "image": "Four%20Seasons/car-1.png",
-    "alt": "Four Seasons screenshot 1",
     "year": "2024"
   },
   {
@@ -86,7 +77,6 @@
     "category": "Fine Arts",
     "url": "picnic.html",
     "image": "Picnic/thumb.jpg",
-    "alt": "Picnic project preview",
     "year": "2024"
   },
   {
@@ -95,7 +85,6 @@
     "category": "Fine Arts",
     "url": "dangled-dreams.html",
     "image": "Dangled%20Dreams/1.jpg",
-    "alt": "Dangled Dreams installation photograph 1",
     "year": "2024"
   },
   {
@@ -104,7 +93,6 @@
     "category": "Fine Arts",
     "url": "stranded.html",
     "image": "Stranded/1.jpg",
-    "alt": "Stranded tapestry",
     "year": "2024"
   },
   {
@@ -113,7 +101,6 @@
     "category": "Fine Arts",
     "url": "zhu-instagram.html",
     "image": "zhu%20shan/1.jpeg",
-    "alt": "Found letters addressed to Zhu Shan, photograph 1",
     "year": "2024"
   },
   {
@@ -122,7 +109,6 @@
     "category": "Fine Arts",
     "url": "the-best-thing-i-could-have.html",
     "image": "best%20thing%20fish/overview.jpg",
-    "alt": "Installation with a textile fish on a porcelain plate and two video screens",
     "year": "2023"
   },
   {
@@ -131,7 +117,6 @@
     "category": "Fine Arts",
     "url": "my-body-when-i-walk.html",
     "image": "my%20body/1.png",
-    "alt": "My Body When I Walk film still 1",
     "year": "2023"
   },
   {
@@ -140,7 +125,6 @@
     "category": "Game Design",
     "url": "kira.html",
     "image": "Game%20Concepts/Kira/prev.jfif",
-    "alt": "Kira - Visual Novel preview",
     "year": "2022"
   },
   {
@@ -149,7 +133,6 @@
     "category": "Game Design",
     "url": "paradox.html",
     "image": "Game%20Concepts/Paradox/prev.jpg",
-    "alt": "Paradox - First-Person Puzzle Game preview",
     "year": "2022"
   },
   {
@@ -158,7 +141,6 @@
     "category": "Game Design",
     "url": "call-of-nature.html",
     "image": "Game%20Concepts/Call%20of%20Nature/prev.jpg",
-    "alt": "Call of Nature - Immersive Exhibition preview",
     "year": "2022"
   },
   {
@@ -167,7 +149,6 @@
     "category": "Game Design",
     "url": "memo.html",
     "image": "Game%20Concepts/Memo/prev.png",
-    "alt": "Memo - Point-and-Click Puzzle Game preview",
     "year": "2021"
   },
   {
@@ -176,8 +157,7 @@
     "category": "Branding/Marketing",
     "year": "2023",
     "url": "branding-mabvi.html",
-    "image": "Branding/MABVI/7.png",
-    "alt": "MABVI and Empower Run posters displayed on a brick wall"
+    "image": "Branding/MABVI/7.png"
   },
   {
     "id": "vermilion",
@@ -185,8 +165,7 @@
     "year": "2025",
     "category": "Branding/Marketing",
     "url": "vermilion.html",
-    "image": "Branding/Vermilion/2.jpg",
-    "alt": "Vermilion promotion thumbnail 2"
+    "image": "Branding/Vermilion/2.jpg"
   },
   {
     "id": "atayal-zine",
@@ -194,8 +173,7 @@
     "title": "Tattoo in Atayal",
     "category": "Visual Design",
     "url": "atayal-zine.html",
-    "image": "Zines/Atayal/1.jpg",
-    "alt": "Tattoo in Atayal zine cover"
+    "image": "Zines/Atayal/1.jpg"
   },
   {
     "id": "water-zine",
@@ -203,7 +181,6 @@
     "title": "The Story of Water",
     "category": "Visual Design",
     "url": "water-zine.html",
-    "image": "Zines/Water/1.jpg",
-    "alt": "The Story of Water zine cover"
+    "image": "Zines/Water/1.jpg"
   }
 ]

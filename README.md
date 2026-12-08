@@ -1,111 +1,110 @@
-# Nikki - Design portfolio
+﻿# Nikki - Design portfolio
 
-A static HTML, CSS, and JavaScript portfolio. Open `index.html` directly in a browser or serve the folder with any static web server. No build step is required.
+A multi-page HTML, CSS, and JavaScript portfolio with 23 projects. The home page
+and Explore page load local JSON asynchronously and let visitors combine a text
+search with seven category filters. No backend or frontend framework is needed.
 
-## Shared navigation
+## Run locally
 
-Edit `components.js` to update navigation across every page:
+1. Open a terminal in this project folder.
+2. Run `npm install` once to install Vite.
+3. Run `npm run dev` and keep that terminal open.
+4. Open the URL Vite prints, normally `http://localhost:5173/`.
+   Explore is at `http://localhost:5173/explore.html`.
 
-- `sidebarTemplate`: name animation, project links, About, contact, social links, and CV.
-- `navigationTemplate`: top category links.
+Use the local server: opening the HTML file directly does not allow the JSON
+request and ES modules to work normally.
 
-Every HTML page loads `components.js` and includes `<site-sidebar></site-sidebar>` before `<main>` and `<site-navigation></site-navigation>` inside `<main>`. The components automatically mark the current page with `aria-current="page"`. Styles remain in `style.css`.
+## Production
 
-Navigation requires JavaScript. Pages still use normal links and browser page loads; these shared components centralize editing rather than turning the site into a single-page app.
+1. Run `npm run build`. Production files are created in `dist/`.
+2. Run `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`.
+3. Open `http://127.0.0.1:4173/`.
 
-## Add a project
+Vite bundles and minifies the Home/Explore JavaScript and CSS. The small copy step
+in `vite.config.mjs` keeps the other HTML pages, classic scripts, and original
+asset paths in `dist/`. Vite warns that classic scripts cannot be bundled;
+these scripts are deliberately copied and still run with `defer`. The other
+project pages keep their readable HTML and CSS. Some images also have generated
+hashed copies because Vite processes the HTML inputs.
 
-Create an HTML page using an existing project page as a starting point. Keep the shared component tags and script, replace the project content, and add its link once in `sidebarTemplate`. Add a home-page thumbnail in `index.html` if desired.
+## Code map
 
-Image assets live in their project folders. Font files are in `diatype-font-family/`.
+- `js/explore-main.js`: connects the form, URL history, loading, and page updates.
+- `js/project-data.js`: receives a URL and fetch function, returns the JSON data.
+- `js/project-search.js`: returns matching projects using loops and conditions.
+- `js/project-view.js`: reads category links and returns new options or cards.
+- `data/projects.json`: titles, years, categories, image paths, and project links.
+- `components.js`: shared navigation templates and two small custom elements.
+- `art-slideshow.js`: previous/next, keyboard arrows, scrolling, and resize handling.
+- `style.css`: shared appearance, including concept-sheet and zine layouts.
+- `explore.css`: search form styles.
+- `vite.config.mjs`: multi-page build and copying original assets.
 
-## Development and production build
+The reusable ES modules do not import each other or run page-changing code when
+imported. They receive their inputs and return values. The view module creates
+new detached elements; the main script inserts them and updates the active tags.
+The search function is pure: it does not change its input or use the DOM.
+Fetching necessarily performs I/O, so the data loader is not mathematically pure;
+its fetch function is passed explicitly and the request starts only when called.
+This follows the brief's examples of data-request and DOM-related modules while
+keeping effects out of module initialization.
 
-The existing pages can still be opened directly. The new Explore page uses ES6
-modules and fetched JSON, so serve it over HTTP:
+## Course brief checklist
 
-```sh
-npm install
-npm run dev
-npm run build
-npm run preview
-```
+| Requirement | Implementation |
+| --- | --- |
+| Frontend HTML/CSS/JS application | Existing portfolio pages and interactive project explorer |
+| Asynchronous datasource | `await fetcher(url)` and `await response.json()` using local JSON |
+| Reusable ES6 modules and main script | Data, search, and view modules coordinated by `explore-main.js` |
+| Self-contained modules with return values | Explicit inputs and returned arrays/data/elements; no shared module state |
+| User interaction and standard HTML | Search input, category select, reset/retry buttons, image galleries, audio and video |
+| npm and Vite workflow | `dev`, `build`, and `preview` scripts |
+| Production output | Vite generates `dist/`; Home/Explore bundles are minified |
+| Avoid unnecessary libraries | Vite is the only direct development dependency; browser code uses native APIs |
+| Git repository | Existing repository and GitHub URL in `package.json` |
 
-The home page now includes search and category filtering in its existing project
-grid. Its two original project cards are reused unchanged when data loads and
-remain available if loading fails or the source page is opened directly.
-`/explore.html` also remains available at its original URL. The right-edge tags
-remain on the right. Vite builds all root HTML pages into `dist/`;
-there is no SPA routing fallback and no deployment configuration.
+The brief allows local JSON; an external API, authentication, backend, charting
+library, and form submission are examples or optional choices, not all mandatory
+features. Check the licenses of any borrowed code and assets before submission;
+this code review cannot establish their provenance.
 
-The preservation plugin in `vite.config.mjs` copies unchanged legacy pages, scripts,
-styles, and asset folders unchanged after Vite builds. This deliberately retains
-classic-script behavior and original asset URLs, including full-image links.
-Vite's classic-script warnings are expected; those scripts are copied unchanged.
-Home and Explore are processed by Vite so their module bundles and CSS are optimized. Generated hashed copies of
-some legacy assets also remain in the output; preservation takes priority over
-deduplicating the existing site's assets.
+## Editing content
 
-## Explore extension
+Add a project page by copying a similar HTML file, then add its record to
+`data/projects.json`. Keep image path capitalization identical to the folder name.
+Use the existing category names from `components.js`. Empty categories remain
+selectable. The first two Home cards are kept as their original HTML elements.
 
-`data/projects.json` indexes twenty-three projects without moving their original
-content. Titles, image descriptions, and links come from existing pages.
-The right-edge tags in `components.js` define the category names and order used
-by both the home and Explore dropdowns: Game Design, Web Design & Development,
-Creative Coding, Branding/Marketing, Visual Design, Fine Arts, and Sound Design.
-Categories without projects remain selectable and show an empty-results message.
-Tags open the home page with a category query parameter; dropdown changes update
-that parameter and the active tag. Reload and browser Back/Forward restore the
-selected category. The wordmark returns to the unfiltered home page.
+Edit `sidebarTemplate` and `navigationTemplate` in `components.js` to update shared
+navigation. Keep `<site-sidebar>` and `<site-navigation>` in each page. The
+navigation uses two custom elements so the same markup can be reused everywhere.
+Normal links still load normal pages; there is no single-page routing system.
 
-Onishi Gallery Inventory Management System is one project under Web Design &
-Development. Creative Coding Website is under Creative Coding; Frankenstein is
-under Fine Arts; the three sound projects remain under Sound Design. Project
-cards retain their original destination URLs. Existing category page URLs remain
-available; their shared tags now lead to the unified category filters.
+Category changes update the URL and highlighted right-edge tag. Reload and
+Back/Forward restore the category. Search terms are not stored in the URL.
+Clear filters resets both fields. Loading errors show the existing retry button.
+Project images, copy, page order, media, and external play/read links are retained.
 
-`js/explore-main.js` coordinates asynchronous loading, search and category events.
-`project-data.js` loads and validates JSON; `project-search.js` filters data without
-DOM effects; `project-view.js` renders into explicitly supplied elements. Search
-and category filters combine, and Clear filters restores the full list. Loading,
-empty-result and retry states are included. `explore.css` is scoped to the new page.
+## Review and verification (December 8, 2026)
 
-With a production preview running on port 4173, run:
+Reviewed all 28 HTML pages, CSS, JavaScript modules, navigation/slideshow scripts,
+data, build configuration, package files, and test scripts before editing.
+Generated `dist/` and third-party `node_modules/` are outputs, not student source.
 
-```sh
-node scripts/verify.mjs
-```
+Simplified chained array operations and conditional expressions into loops and
+`if/else`; removed the unused category helper, old season carousel and its tests,
+and unnecessary direct dependencies already managed by Vite. Moved repeated zine
+and concept-sheet CSS into the shared stylesheet and expanded CSS formatting.
+Local JSON was checked during the review. The optional verification scripts were
+later removed to simplify the project; they were not used by the website.
 
-This checks module behavior, original file preservation against Git HEAD, all
-production page responses, local links/assets and the absence of SPA fallback.
-Set `PREVIEW_URL` if preview uses another port. DOM checks use a test double, not
-a real browser; desktop/mobile appearance and keyboard/media behavior still need
-browser QA when a browser testing surface is available. The known slideshow
-status-element issue is intentionally unchanged.
+Also corrected `MakingOutPet` path capitalization and allowed the slideshow's
+counter to be absent on Frankenstein, where it was already commented out. The
+counter stays invisible and the existing arrow/scroll behavior can now finish
+without a null-element exception.
 
-## Later phase: playable projects
-
-Playable game integration remains part of the Dynamic Playable Portfolio roadmap.
-Four Seasons has a Game Design page using all five `Four Seasons/car-n.png`
-images in numeric order. It uses the same horizontal scroll-snap gallery and
-`art-slideshow.js` as Frankenstein, with swipe, arrow controls and keyboard
-navigation instead of autoplay. Its arrows use the same yellow backgrounds as Frankenstein.
-The supplied YouTube video is
-embedded below the itch.io link at the bottom of the project content.
-Its thumbnail is `car-1.png`; the play link uses the supplied itch.io URL.
-A Sorry Place has a Game Design page with all eight supplied images in numeric
-order, the original description, and the supplied itch.io play link. Its listing
-thumbnail uses `A Sorry Place/1.png`.
-Making Out with Your Pet now has a Game Design project page using the supplied
-`makingoutpet/` images, including gameplay screenshots and both endings. Its
-Play on itch.io button uses the supplied project URL. No embedded game or local
-build has been added; embedding remains a later phase.
-No local game builds or gameplay recordings were found in this repository. The
-existing itch.io profile link is not a specific game embed URL. Existing creative
-coding links are interactive-project candidates, not confirmed embeddable games.
-
-Once actual builds or game URLs are provided, evaluate direct launch links first,
-then optional click-to-load embeds if supported by the game's host. Local web
-builds would require checking their asset paths and hosting requirements. Gameplay
-previews should use supplied screenshots or recordings of the actual game. No
-game URLs, builds, previews or embeds have been invented or added.
+Browser checks in Edge covered Home loading, multi-word search, combined category
+filtering, no results, clearing filters, Back navigation, Explore category URLs,
+and Four Seasons next-image controls. This is a targeted desktop check, not an
+exhaustive mobile or external-media playback audit.
