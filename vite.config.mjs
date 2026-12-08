@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const preserved = [
+  '.nojekyll', // Let GitHub Pages serve image names that start with an underscore.
   'components.js', 'art-slideshow.js', 'style.css', 'headshot.png',
   'CreativeCodingWebsite', 'GalleryInventoryWeb', 'diatype-font-family',
   'frankenstein', 'soundscapes', 'MakingOutPet', 'A Sorry Place', 'Four Seasons',
