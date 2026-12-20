@@ -2,7 +2,7 @@
   {
     "id": "gallery-inventory",
     "title": "Onishi Gallery Inventory Management System",
-    "category": "Web Design & Development",
+    "category": "Web & Creative Technology",
     "url": "gallery-inventory.html",
     "image": "GalleryInventoryWeb/Laptop-Mockup-Graphics-725081-1.jpg",
     "year": "2026"
@@ -10,7 +10,7 @@
   {
     "id": "creative-coding",
     "title": "Creative Coding Website",
-    "category": "Creative Coding",
+    "category": "Web & Creative Technology",
     "url": "creative-coding.html",
     "image": "CreativeCodingWebsite/main.png",
     "year": "2024-2026"
@@ -22,6 +22,33 @@
     "url": "frankenstein.html",
     "image": "frankenstein/DSC05635.jpg",
     "year": "2024"
+  },
+  {
+    "id": "a-thousand-plateau",
+    "title": "a thousand plateau",
+    "year": "2023",
+    "category": "Fine Arts",
+    "url": "Courseworks/a%20thousand%20plateau,%202023.jfif",
+    "image": "Courseworks/a%20thousand%20plateau,%202023.jfif",
+    "lightbox": "a-thousand-plateau"
+  },
+  {
+    "id": "you-ai-ping-he",
+    "title": "有爱平和",
+    "year": "2023",
+    "category": "Fine Arts",
+    "url": "Courseworks/有爱平和_2023.png",
+    "image": "Courseworks/有爱平和_2023.png",
+    "lightbox": "you-ai-ping-he"
+  },
+  {
+    "id": "hand-accessory-design",
+    "title": "Hand Accessory Design",
+    "year": "2023",
+    "category": "Fine Arts",
+    "url": "Courseworks/Hand%20Accessory%20Design,%202023.jpg",
+    "image": "Courseworks/Hand%20Accessory%20Design,%202023.jpg",
+    "lightbox": "hand-accessory-design"
   },
   {
     "id": "desecration",
@@ -46,6 +73,102 @@
     "url": "sound-design.html#a-sudden-title",
     "image": "soundscapes/-1024x711.jpg",
     "year": "2024"
+  },
+  {
+    "id": "a-cat-in-space",
+    "title": "A Cat in Space",
+    "category": "Game Design",
+    "url": "Games/A%20Cat%20in%20Space%2C%202024.jpg",
+    "image": "Games/A%20Cat%20in%20Space%2C%202024.jpg",
+    "year": "2024",
+    "lightbox": "a-cat-in-space"
+  },
+  {
+    "id": "a-spider-named-spike",
+    "title": "A Spider Named Spike",
+    "category": "Game Design",
+    "url": "Games/A%20Spider%20Named%20Spike%2C%202025.png",
+    "image": "Games/A%20Spider%20Named%20Spike%2C%202025.png",
+    "year": "2025",
+    "lightbox": "a-spider-named-spike"
+  },
+  {
+    "id": "answer-sheet",
+    "title": "Answer Sheet",
+    "category": "Game Design",
+    "url": "Games/Answer%20Sheet.png",
+    "image": "Games/Answer%20Sheet.png",
+    "lightbox": "answer-sheet"
+  },
+  {
+    "id": "closing-time7112005",
+    "title": "Closing Time7112005",
+    "category": "Game Design",
+    "url": "Games/Closing%20Time7112005.png",
+    "image": "Games/Closing%20Time7112005.png",
+    "lightbox": "closing-time7112005"
+  },
+  {
+    "id": "fallen-angels",
+    "title": "Fallen Angels",
+    "category": "Game Design",
+    "url": "Games/Fallen%20Angels%2C%202025.jpg",
+    "image": "Games/Fallen%20Angels%2C%202025.jpg",
+    "year": "2025",
+    "lightbox": "fallen-angels"
+  },
+  {
+    "id": "make-your-own-funeral-ring",
+    "title": "Make Your Own Funeral Ring",
+    "category": "Game Design",
+    "url": "Games/Make%20Your%20Own%20Funeral%20Ring%2C%202025.jpg",
+    "image": "Games/Make%20Your%20Own%20Funeral%20Ring%2C%202025.jpg",
+    "year": "2025",
+    "lightbox": "make-your-own-funeral-ring"
+  },
+  {
+    "id": "moving-out",
+    "title": "Moving Out",
+    "category": "Game Design",
+    "url": "Games/Moving%20Out%2C%202025.png",
+    "image": "Games/Moving%20Out%2C%202025.png",
+    "year": "2025",
+    "lightbox": "moving-out"
+  },
+  {
+    "id": "phils-magic-house",
+    "title": "Phil's Magic House",
+    "category": "Game Design",
+    "url": "Games/Phil's%20Magic%20House%2C%202025.png",
+    "image": "Games/Phil's%20Magic%20House%2C%202025.png",
+    "year": "2025",
+    "lightbox": "phils-magic-house"
+  },
+  {
+    "id": "soul",
+    "title": "Soul",
+    "category": "Game Design",
+    "url": "Games/Soul%2C%202021.png",
+    "image": "Games/Soul%2C%202021.png",
+    "year": "2021",
+    "lightbox": "soul"
+  },
+  {
+    "id": "wheel-pong",
+    "title": "Wheel Pong",
+    "category": "Game Design",
+    "url": "Games/Wheel%20Pong%2C%202025.png",
+    "image": "Games/Wheel%20Pong%2C%202025.png",
+    "year": "2025",
+    "lightbox": "wheel-pong"
+  },
+  {
+    "id": "potty-training",
+    "title": "Potty Training",
+    "category": "Game Design",
+    "url": "potty-training.html",
+    "image": "Games/Potty%20Training%2C%202025/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-20%20174515.jpg",
+    "year": "2025"
   },
   {
     "id": "making-out-with-your-pet",
@@ -154,16 +277,40 @@
   {
     "id": "branding-mabvi",
     "title": "Branding for MABVI",
-    "category": "Branding/Marketing",
+    "category": "Graphic & Visual",
     "year": "2023",
     "url": "branding-mabvi.html",
     "image": "Branding/MABVI/7.png"
   },
   {
+    "id": "poster-1",
+    "title": "Poster Design",
+    "category": "Graphic & Visual",
+    "url": "Branding/poster1.png",
+    "image": "Branding/poster1.png",
+    "lightbox": "posters"
+  },
+  {
+    "id": "poster-2",
+    "title": "Poster Design",
+    "category": "Graphic & Visual",
+    "url": "Branding/poster2.jpg",
+    "image": "Branding/poster2.jpg",
+    "lightbox": "posters"
+  },
+  {
+    "id": "poster-3",
+    "title": "Poster Design",
+    "category": "Graphic & Visual",
+    "url": "Branding/poster3.jpg",
+    "image": "Branding/poster3.jpg",
+    "lightbox": "posters"
+  },
+  {
     "id": "vermilion",
     "title": "Vermilion",
     "year": "2025",
-    "category": "Branding/Marketing",
+    "category": "Graphic & Visual",
     "url": "vermilion.html",
     "image": "Branding/Vermilion/2.jpg"
   },
@@ -171,7 +318,7 @@
     "id": "atayal-zine",
     "year": "2023",
     "title": "Tattoo in Atayal",
-    "category": "Visual Design",
+    "category": "Graphic & Visual",
     "url": "atayal-zine.html",
     "image": "Zines/Atayal/1.jpg"
   },
@@ -179,8 +326,16 @@
     "id": "water-zine",
     "year": "2023",
     "title": "The Story of Water",
-    "category": "Visual Design",
+    "category": "Graphic & Visual",
     "url": "water-zine.html",
     "image": "Zines/Water/1.jpg"
+  },
+  {
+    "id": "dazzling",
+    "title": "Dazzling",
+    "year": "2024",
+    "category": "Graphic & Visual",
+    "url": "https://nikkitian.itch.io/dazzling",
+    "image": "Courseworks/Dazzling_2024.jpg"
   }
 ]

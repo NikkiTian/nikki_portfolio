@@ -10,7 +10,7 @@ const preserved = [
   'CreativeCodingWebsite', 'GalleryInventoryWeb', 'diatype-font-family',
   'frankenstein', 'soundscapes', 'MakingOutPet', 'A Sorry Place', 'Four Seasons',
   'Picnic', 'Dangled Dreams', 'Stranded', 'zhu shan', 'best thing fish', 'my body',
-  'Game Concepts', 'Branding/MABVI', 'Branding/Vermilion', 'Zines', 'data',
+  'Game Concepts', 'Games', 'Branding', 'Courseworks', 'Zines', 'data',
 ];
 const pages = [];
 for (const name of readdirSync(root)) {

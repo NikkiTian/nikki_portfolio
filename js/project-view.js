@@ -33,10 +33,15 @@ export function createCard(document, project) {
   card.className = 'project-card';
   const link = document.createElement('a');
   link.href = project.url;
+  if (project.lightbox) {
+    link.dataset.lightbox = project.lightbox;
+    card.classList.add('poster-card');
+  }
   if (project.image) {
     const image = document.createElement('img');
     image.className = 'project-thumbnail';
     image.src = project.image;
+    image.alt = project.title;
     image.loading = 'lazy';
     link.append(image);
   }

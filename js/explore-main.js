@@ -43,7 +43,9 @@ function updateResults() {
 }
 
 function restoreCategory() {
-  const slug = new URLSearchParams(window.location.search).get('category');
+  let slug = new URLSearchParams(window.location.search).get('category');
+  if (slug === 'web-design-development' || slug === 'creative-coding') slug = 'web-creative-technology';
+  if (slug === 'graphic-visual-design' || slug === 'visual-design' || slug === 'branding-marketing') slug = 'graphic-visual';
   category.value = '';
   for (const tag of tags) {
     if (tag.slug === slug) {
