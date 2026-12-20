@@ -16,6 +16,46 @@
     "year": "2024-2026"
   },
   {
+    "id": "untitled",
+    "title": "Untitled",
+    "category": "Web & Creative Technology",
+    "url": "https://nikkitian.github.io/Critical-Comp-Profile/within_and_without_illusion/index.html",
+    "image": "Courseworks/Untitled%2C%202024.png",
+    "year": "2024"
+  },
+  {
+    "id": "love-you-jimmy",
+    "title": "love you, jimmy",
+    "category": "Web & Creative Technology",
+    "url": "https://nikkitian.github.io/Critical-Comp-Profile/portrait_jimmy/jimmy.html",
+    "image": "Courseworks/love%20you%2C%20jimmy%2C%202023.png",
+    "year": "2023"
+  },
+  {
+    "id": "hotline",
+    "title": "Hotline",
+    "category": "Web & Creative Technology",
+    "url": "https://nikkitian.github.io/Critical-Comp-Profile/StockMarket/index.html",
+    "image": "Courseworks/Hotline%2C%202025.png",
+    "year": "2025"
+  },
+  {
+    "id": "experimental-camera",
+    "title": "Experimental Camera",
+    "category": "Web & Creative Technology",
+    "url": "https://nikkitian.github.io/Critical-Comp-Profile/ExperimentalCamera/index.html",
+    "image": "CreativeCodingWebsite/-2025-04-27-175347.png",
+    "year": "2024"
+  },
+  {
+    "id": "beer-quiz",
+    "title": "Beer Quiz",
+    "category": "Web & Creative Technology",
+    "url": "https://nikkitian.github.io/Critical-Comp-Profile/BeerQuiz/index.html",
+    "image": "CreativeCodingWebsite/-2025-04-27-175104.png",
+    "year": "2024"
+  },
+  {
     "id": "frankenstein",
     "title": "Frankenstein",
     "category": "Fine Arts",
@@ -78,89 +118,81 @@
     "id": "a-cat-in-space",
     "title": "A Cat in Space",
     "category": "Game Design",
-    "url": "Games/A%20Cat%20in%20Space%2C%202024.jpg",
+    "url": "https://nikkitian.itch.io/i-fixed-a-game",
     "image": "Games/A%20Cat%20in%20Space%2C%202024.jpg",
-    "year": "2024",
-    "lightbox": "a-cat-in-space"
+    "year": "2024"
   },
   {
     "id": "a-spider-named-spike",
     "title": "A Spider Named Spike",
     "category": "Game Design",
-    "url": "Games/A%20Spider%20Named%20Spike%2C%202025.png",
+    "url": "https://nikkitian.itch.io/a-spider-named-spike",
     "image": "Games/A%20Spider%20Named%20Spike%2C%202025.png",
-    "year": "2025",
-    "lightbox": "a-spider-named-spike"
+    "year": "2025"
   },
   {
     "id": "answer-sheet",
     "title": "Answer Sheet",
+    "year": "2025",
     "category": "Game Design",
-    "url": "Games/Answer%20Sheet.png",
-    "image": "Games/Answer%20Sheet.png",
-    "lightbox": "answer-sheet"
+    "url": "https://newazure.itch.io/answer-sheet",
+    "image": "Games/Answer%20Sheet.png"
   },
   {
     "id": "closing-time7112005",
     "title": "Closing Time7112005",
+    "year": "2025",
     "category": "Game Design",
-    "url": "Games/Closing%20Time7112005.png",
-    "image": "Games/Closing%20Time7112005.png",
-    "lightbox": "closing-time7112005"
+    "url": "https://nikkitian.itch.io/closingtime7112005",
+    "image": "Games/Closing%20Time7112005.png"
   },
   {
     "id": "fallen-angels",
     "title": "Fallen Angels",
     "category": "Game Design",
-    "url": "Games/Fallen%20Angels%2C%202025.jpg",
+    "url": "https://nikkitian.itch.io/fallen-angels",
     "image": "Games/Fallen%20Angels%2C%202025.jpg",
-    "year": "2025",
-    "lightbox": "fallen-angels"
+    "year": "2025"
   },
   {
     "id": "make-your-own-funeral-ring",
     "title": "Make Your Own Funeral Ring",
     "category": "Game Design",
-    "url": "Games/Make%20Your%20Own%20Funeral%20Ring%2C%202025.jpg",
+    "url": "https://nikkitian.itch.io/make-your-own-funeral-ring",
     "image": "Games/Make%20Your%20Own%20Funeral%20Ring%2C%202025.jpg",
-    "year": "2025",
-    "lightbox": "make-your-own-funeral-ring"
+    "year": "2025"
   },
   {
     "id": "moving-out",
     "title": "Moving Out",
     "category": "Game Design",
-    "url": "Games/Moving%20Out%2C%202025.png",
+    "url": "https://nikkitian.github.io/Critical-Comp-Profile/Moving_Out/index.html",
     "image": "Games/Moving%20Out%2C%202025.png",
-    "year": "2025",
-    "lightbox": "moving-out"
+    "year": "2025"
   },
   {
     "id": "phils-magic-house",
     "title": "Phil's Magic House",
     "category": "Game Design",
-    "url": "Games/Phil's%20Magic%20House%2C%202025.png",
+    "url": "https://nikkitian.itch.io/phils-magic-house",
     "image": "Games/Phil's%20Magic%20House%2C%202025.png",
-    "year": "2025",
-    "lightbox": "phils-magic-house"
+    "year": "2025"
   },
   {
     "id": "soul",
     "title": "Soul",
     "category": "Game Design",
-    "url": "Games/Soul%2C%202021.png",
+    "url": "https://www.gmhub.com/game/496",
     "image": "Games/Soul%2C%202021.png",
-    "year": "2021",
-    "lightbox": "soul"
+    "year": "2021"
   },
   {
     "id": "wheel-pong",
     "title": "Wheel Pong",
     "category": "Game Design",
-    "url": "Games/Wheel%20Pong%2C%202025.png",
+    "url": "https://nikkitian.itch.io/wheel-pong",
     "image": "Games/Wheel%20Pong%2C%202025.png",
-    "year": "2025",
-    "lightbox": "wheel-pong"
+    "year": "2025"
   },
   {
     "id": "potty-training",
@@ -337,5 +369,77 @@
     "category": "Graphic & Visual",
     "url": "https://nikkitian.itch.io/dazzling",
     "image": "Courseworks/Dazzling_2024.jpg"
+  },
+  {
+    "id": "sketch-1",
+    "title": "Sketch 1",
+    "category": "Graphic & Visual",
+    "url": "sketches/1.jpg",
+    "image": "sketches/1.jpg",
+    "hideTitle": true,
+    "lightbox": "sketches"
+  },
+  {
+    "id": "sketch-2",
+    "title": "Sketch 2",
+    "category": "Graphic & Visual",
+    "url": "sketches/2.jpg",
+    "image": "sketches/2.jpg",
+    "hideTitle": true,
+    "lightbox": "sketches"
+  },
+  {
+    "id": "sketch-3",
+    "title": "Sketch 3",
+    "category": "Graphic & Visual",
+    "url": "sketches/3.jpg",
+    "image": "sketches/3.jpg",
+    "hideTitle": true,
+    "lightbox": "sketches"
+  },
+  {
+    "id": "sketch-4",
+    "title": "Sketch 4",
+    "category": "Graphic & Visual",
+    "url": "sketches/4.jpg",
+    "image": "sketches/4.jpg",
+    "hideTitle": true,
+    "lightbox": "sketches"
+  },
+  {
+    "id": "sketch-5",
+    "title": "Sketch 5",
+    "category": "Graphic & Visual",
+    "url": "sketches/5.jpg",
+    "image": "sketches/5.jpg",
+    "hideTitle": true,
+    "lightbox": "sketches"
+  },
+  {
+    "id": "sketch-6",
+    "title": "Sketch 6",
+    "category": "Graphic & Visual",
+    "url": "sketches/6.jpg",
+    "image": "sketches/6.jpg",
+    "hideTitle": true,
+    "lightbox": "sketches"
+  },
+  {
+    "id": "sketch-7",
+    "title": "Sketch 7",
+    "category": "Graphic & Visual",
+    "url": "sketches/7.jpeg",
+    "image": "sketches/7.jpeg",
+    "hideTitle": true,
+    "lightbox": "sketches"
+  },
+  {
+    "id": "sketch-8",
+    "title": "Sketch 8",
+    "category": "Graphic & Visual",
+    "url": "sketches/8.jpg",
+    "image": "sketches/8.jpg",
+    "hideTitle": true,
+    "lightbox": "sketches"
   }
 ]

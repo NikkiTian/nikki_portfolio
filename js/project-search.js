@@ -1,3 +1,12 @@
+function latestYear(project) {
+  const years = String(project.year ?? '').match(/\b\d{4}\b/g);
+  return years ? Math.max(...years.map(Number)) : null;
+}
+
+function hasPortfolioPage(project) {
+  return /^(?![a-z][a-z\d+.-]*:|\/\/)[^?#]+\.html(?:[?#]|$)/i.test(project.url ?? '');
+}
+
 export function filterProjects(projects, query = '', category = '') {
   const words = query.trim().toLocaleLowerCase().split(/\s+/);
   const matches = [];
@@ -20,5 +29,18 @@ export function filterProjects(projects, query = '', category = '') {
       matches.push(project);
     }
   }
-  return matches;
+  return matches.sort((a, b) => {
+    const aYear = latestYear(a);
+    const bYear = latestYear(b);
+    // Undated work stays below every dated project, including in Game Design.
+    if (aYear === null || bYear === null) {
+      if (aYear !== bYear) return aYear === null ? 1 : -1;
+    }
+    if (category === 'Game Design') {
+      const pageOrder = Number(hasPortfolioPage(b)) - Number(hasPortfolioPage(a));
+      if (pageOrder) return pageOrder;
+    }
+    // For year ranges, use the most recent year. Ties retain the existing order.
+    return (bYear ?? 0) - (aYear ?? 0);
+  });
 }

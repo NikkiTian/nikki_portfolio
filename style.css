@@ -44,11 +44,13 @@ figcaption, .mobile-caption {
   --sidebar-inset: 32px;
   color-scheme: light;
   --paper: #ffffff;
+  --paper-texture: url("main bg.png");
   --ink: #000000;
   --yellow: #eaea22;
   --blue: #0000ee;
   --highlight: #FF2EA7;
   --pink: #ff2ea7;
+  --portfolio-cursor: url("cursor.png") 0 0;
 }
 * {
   box-sizing: border-box;
@@ -62,8 +64,10 @@ html {
   scroll-padding-top: 28px;
 }
 body {
+  cursor: var(--portfolio-cursor), auto;
   margin: 0;
   background: var(--paper);
+  background-repeat: repeat;
   color: var(--ink);
   font-family: "Diatype", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 16px;
@@ -102,7 +106,7 @@ a:focus-visible {
   display: flex;
   flex-direction: column;
   overflow-x: hidden;
-  overflow-y: auto;
+  overflow-y: hidden;
   font-weight: 460;
   font-style: normal;
   letter-spacing: -.025em;
@@ -144,12 +148,28 @@ a:focus-visible {
 }
 .project-nav {
   display: grid;
+  align-content: start;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
   gap: 16px;
   margin: 48px var(--sidebar-inset) 0;
+  padding: 6px;
+  scrollbar-width: none;
+}
+.project-nav::-webkit-scrollbar {
+  display: none;
+}
+.project-nav:focus-visible {
+  outline: 2px solid var(--highlight);
+  outline-offset: -2px;
 }
 .sidebar-footer {
+  flex-shrink: 0;
   margin-top: auto;
-  padding: 40px var(--sidebar-inset) 32px;
+  padding: 16px var(--sidebar-inset) 32px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -182,7 +202,7 @@ a:focus-visible {
 .sidebar-divider:hover::after,
 .sidebar-divider:focus-visible::after,
 .sidebar-resizing .sidebar-divider::after {
-  background: var(--ink);
+  background: transparent;
 }
 .sidebar-divider:focus-visible {
   outline: 2px solid var(--blue);
@@ -845,6 +865,7 @@ site-sidebar, site-navigation {
   .work-page .sidebar {
     position: static;
     width: 100%;
+    max-height: 100svh;
   }
   .work-page .wordmark {
     max-width: 280px;
@@ -960,3 +981,48 @@ a[data-lightbox] { cursor: zoom-in; }
 .image-lightbox button:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
 .lightbox-close { position: absolute; top: 16px; right: 24px; }
 .lightbox-controls { display: flex; gap: 16px; }
+
+/* Keep the supplied cursor on links and controls, with native fallbacks. */
+a[href], a[data-lightbox], button, select, summary, [role="button"],
+.image-lightbox button, .explore-page button, .art-slide-controls button {
+  cursor: var(--portfolio-cursor), pointer;
+}
+input, textarea, [contenteditable="true"] {
+  cursor: text;
+}
+button:disabled {
+  cursor: default;
+}
+
+/* Fade only the texture, leaving surface colors and content fully opaque. */
+body, #previews-title, .category-nav a, .art-slide-controls button,
+.sound-project > h2, .sound-prologue, .explore-page button,
+.four-seasons-case button, .potty-training-case button,
+.image-lightbox button:not(.lightbox-close) {
+  position: relative;
+}
+body, .sidebar, .skip-link, #previews-title, .category-nav a,
+.art-slide-controls button, .sound-project > h2, .sound-prologue,
+.image-lightbox button, .explore-page button,
+.four-seasons-case button, .potty-training-case button {
+  isolation: isolate;
+}
+.sidebar {
+  contain: paint;
+}
+body::before, .sidebar::before, .skip-link::before, #previews-title::before,
+.category-nav a::before, .art-slide-controls button::before,
+.sound-project > h2::before, .sound-prologue::before,
+.image-lightbox button::before, .explore-page button::before,
+.four-seasons-case button::before, .potty-training-case button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background-image: var(--paper-texture);
+  background-repeat: repeat;
+  opacity: 0.3;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}

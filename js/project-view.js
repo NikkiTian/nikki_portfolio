@@ -45,12 +45,14 @@ export function createCard(document, project) {
     image.loading = 'lazy';
     link.append(image);
   }
-  const heading = document.createElement('h2');
-  heading.textContent = project.title;
-  if (project.year) {
-    heading.textContent += ', ' + project.year;
+  if (!project.hideTitle) {
+    const heading = document.createElement('h2');
+    heading.textContent = project.title;
+    if (project.year) {
+      heading.textContent += ', ' + project.year;
+    }
+    link.append(heading);
   }
-  link.append(heading);
   const category = document.createElement('p');
   category.className = 'explore-category';
   category.textContent = project.category;

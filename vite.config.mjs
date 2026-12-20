@@ -6,11 +6,12 @@ import { fileURLToPath } from 'node:url';
 const root = dirname(fileURLToPath(import.meta.url));
 const preserved = [
   '.nojekyll', // Let GitHub Pages serve image names that start with an underscore.
-  'components.js', 'art-slideshow.js', 'style.css', 'headshot.png',
+  'main bg.png',
+  'components.js', 'art-slideshow.js', 'style.css', 'headshot.png', 'mouseLogo_Blue_noBG.ico', 'cursor.png',
   'CreativeCodingWebsite', 'GalleryInventoryWeb', 'diatype-font-family',
   'frankenstein', 'soundscapes', 'MakingOutPet', 'A Sorry Place', 'Four Seasons',
   'Picnic', 'Dangled Dreams', 'Stranded', 'zhu shan', 'best thing fish', 'my body',
-  'Game Concepts', 'Games', 'Branding', 'Courseworks', 'Zines', 'data',
+  'Game Concepts', 'Games', 'Branding', 'Courseworks', 'Zines', 'sketches', 'data',
 ];
 const pages = [];
 for (const name of readdirSync(root)) {

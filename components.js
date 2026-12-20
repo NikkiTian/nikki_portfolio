@@ -3,9 +3,29 @@ const sidebarTemplate = `<aside class="sidebar">
   <a class="wordmark" href="index.html" aria-label="nikkitian, home">
     <span class="wordmark-track" aria-hidden="true"><span>nikkitian</span><span>nikkitian</span></span>
   </a>
-  <nav class="project-nav" aria-label="Selected projects">
+  <nav class="project-nav" aria-label="Projects" tabindex="0">
     <a href="gallery-inventory.html">Onishi Gallery Inventory Management System</a>
     <a href="creative-coding.html">Creative Coding Website</a>
+    <a href="sound-design.html">Sound Design</a>
+    <a href="potty-training.html">Potty Training</a>
+    <a href="making-out-with-your-pet.html">Making Out with Your Pet</a>
+    <a href="a-sorry-place.html">A Sorry Place</a>
+    <a href="vermilion.html">Vermilion</a>
+    <a href="frankenstein.html">Frankenstein</a>
+    <a href="four-seasons.html">Four Seasons</a>
+    <a href="picnic.html">Picnic</a>
+    <a href="dangled-dreams.html">Dangled Dreams</a>
+    <a href="stranded.html">Stranded</a>
+    <a href="zhu-instagram.html">Zhu’s Instagram Post</a>
+    <a href="the-best-thing-i-could-have.html">The Best Thing I Could Have</a>
+    <a href="my-body-when-i-walk.html">My Body When I Walk</a>
+    <a href="branding-mabvi.html">Branding for MABVI</a>
+    <a href="atayal-zine.html">Tattoo in Atayal</a>
+    <a href="water-zine.html">The Story of Water</a>
+    <a href="kira.html">Kira - Visual Novel</a>
+    <a href="paradox.html">Paradox - First-Person Puzzle Game</a>
+    <a href="call-of-nature.html">Call of Nature - Immersive Exhibition</a>
+    <a href="memo.html">Memo - Point-and-Click Puzzle Game</a>
   </nav>
   <nav class="sidebar-footer" aria-label="About and social links">
     <a href="about.html">About</a>
