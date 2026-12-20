@@ -324,6 +324,9 @@ h2 {
   }
 }
 @media (max-width: 650px) {
+  .sidebar, .sidebar-divider {
+    display: none;
+  }
   .gallery a {
     flex-basis: 100%;
   }
@@ -354,6 +357,7 @@ h2 {
     font-size: 20px;
   }
   main {
+    margin-left: 0;
     padding: 0 20px;
   }
 }
@@ -456,6 +460,11 @@ h2 {
   }
   .category-nav a {
     font-size: 20px;
+  }
+}
+@media (max-width: 650px) {
+  .category-nav {
+    display: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -608,6 +617,41 @@ h2 {
   }
 }
 /* Shared components use the existing page layout and global styles. */
+.mobile-wordmark, .mobile-social-links {
+  display: none;
+}
+@media (max-width: 650px) {
+  .mobile-wordmark {
+    display: block;
+    width: 100%;
+    padding-block: 8px;
+  }
+  .mobile-social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(10px, 3vw, 20px);
+    padding: 0 0 24px;
+  }
+  .mobile-social-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    white-space: nowrap;
+    font-family: "Diatype Condensed", "Diatype", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+  }
+  .mobile-social-links a[aria-current="page"] {
+    color: var(--highlight);
+  }
+  .explore-page .project-pagination {
+    padding-bottom: 8px;
+  }
+  .explore-page .category-content {
+    padding-bottom: 8px;
+  }
+}
 site-sidebar, site-navigation {
   display: contents;
 }
@@ -889,6 +933,9 @@ site-sidebar, site-navigation {
   }
 }
 @media (max-width: 650px) {
+  .work-page .mobile-wordmark {
+    max-width: none;
+  }
   .project-page .case-image-pair .case-image {
     flex: auto;
     margin-inline: auto;

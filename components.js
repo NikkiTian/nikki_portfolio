@@ -99,6 +99,12 @@ customElements.define('site-sidebar', class extends HTMLElement {
     renderNavigation(this, sidebarTemplate);
     const sidebar = this.querySelector('.sidebar');
     sidebar.id = 'site-menu';
+    const mobileWordmark = sidebar.querySelector('.wordmark').cloneNode(true);
+    mobileWordmark.classList.add('mobile-wordmark');
+    this.append(mobileWordmark);
+    const mobileLinks = sidebar.querySelector('.sidebar-footer').cloneNode(true);
+    mobileLinks.className = 'mobile-social-links';
+    document.querySelector('main').append(mobileLinks);
     const divider = document.createElement('div');
     divider.className = 'sidebar-divider';
     divider.tabIndex = 0;
@@ -171,6 +177,8 @@ customElements.define('site-sidebar', class extends HTMLElement {
     this.cleanup = () => {
       stopDrag();
       controller.abort();
+      mobileWordmark.remove();
+      mobileLinks.remove();
       root.style.removeProperty('--sidebar-user-width');
     };
     update();

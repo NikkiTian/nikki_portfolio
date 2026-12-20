@@ -67,6 +67,28 @@
 .explore-page #explore-retry {
   margin-top: 16px;
 }
+.project-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding-bottom: 40px;
+}
+.project-pagination[hidden] {
+  display: none;
+}
+.project-pagination button {
+  min-width: 44px;
+  min-height: 44px;
+}
+.project-pagination button[aria-current="page"] {
+  background: var(--pink);
+  font-weight: 700;
+}
+.project-pagination button:disabled {
+  opacity: .4;
+  cursor: default;
+}
 .explore-page .home-explore-controls {
   padding-top: 43px;
 }
