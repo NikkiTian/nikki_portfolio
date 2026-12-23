@@ -1,27 +1,27 @@
 @font-face {
   font-family: "Diatype Condensed";
-  src: url("diatype-font-family/ABCDiatypeCondensed-Bold-Trial.otf") format("opentype");
+  src: url("assets/diatype-font-family/ABCDiatypeCondensed-Bold-Trial.otf") format("opentype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Diatype Condensed";
-  src: url("diatype-font-family/ABCDiatypeCondensed-Medium-Trial.otf") format("opentype");
+  src: url("assets/diatype-font-family/ABCDiatypeCondensed-Medium-Trial.otf") format("opentype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Diatype Expanded";
-  src: url("diatype-font-family/ABCDiatype-BoldItalic-Trial.otf") format("opentype");
+  src: url("assets/diatype-font-family/ABCDiatype-BoldItalic-Trial.otf") format("opentype");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: "Diatype Condensed Caption";
-  src: url("diatype-font-family/ABCDiatypeCondensed-BoldItalic-Trial.otf") format("opentype");
+  src: url("assets/diatype-font-family/ABCDiatypeCondensed-BoldItalic-Trial.otf") format("opentype");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
@@ -34,7 +34,7 @@ figcaption, .mobile-caption {
 /* Shared variable font: weight follows each element's hierarchy. */
 @font-face {
   font-family: "Diatype";
-  src: url("diatype-font-family/ABCDiatypeVariable-Trial.ttf") format("truetype");
+  src: url("assets/diatype-font-family/ABCDiatypeVariable-Trial.ttf") format("truetype");
   font-weight: 200 1000;
   font-style: normal;
   font-display: swap;
@@ -44,13 +44,13 @@ figcaption, .mobile-caption {
   --sidebar-inset: 32px;
   color-scheme: light;
   --paper: #ffffff;
-  --paper-texture: url("main bg.png");
+  --paper-texture: url("assets/images/main bg.png");
   --ink: #000000;
   --yellow: #eaea22;
   --blue: #0000ee;
   --highlight: #FF2EA7;
   --pink: #ff2ea7;
-  --portfolio-cursor: url("cursor.png") 0 0;
+  --portfolio-cursor: url("assets/images/cursor.png") 0 0;
 }
 * {
   box-sizing: border-box;
@@ -189,7 +189,7 @@ a:focus-visible {
   width: 16px;
   transform: translateX(-50%);
   z-index: 21;
-  cursor: url("cursor_arrow.png") 50 50, col-resize;
+  cursor: url("assets/images/cursor_arrow.png") 50 50, col-resize;
   touch-action: none;
 }
 .sidebar-divider::after {
@@ -211,7 +211,7 @@ a:focus-visible {
   display: none;
 }
 .sidebar-resizing, .sidebar-resizing * {
-  cursor: url("cursor_arrow.png") 50 50, col-resize !important;
+  cursor: url("assets/images/cursor_arrow.png") 50 50, col-resize !important;
   user-select: none !important;
 }
 main {

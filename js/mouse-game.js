@@ -14,7 +14,7 @@ export async function mountMouseGame() {
   const canvas = section.querySelector('canvas');
   const ctx = canvas.getContext('2d');
   const logo = new Image();
-  logo.src = new URL('../mouseLogo_Blue_noBG.png', import.meta.url).href;
+  logo.src = new URL('../assets/images/mouseLogo_Blue_noBG.png', import.meta.url).href;
   const root = document.documentElement;
   const theme = getComputedStyle(root);
   const yellow = theme.getPropertyValue('--yellow').trim();

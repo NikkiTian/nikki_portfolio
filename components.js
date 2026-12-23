@@ -1,3 +1,6 @@
+// Resolve shared navigation from this script so nested pages and subpath hosting work.
+const siteRoot = new URL('.', document.currentScript.src);
+
 // Only external web links open new tabs, including dynamically added cards.
 function openLinkInNewTab(link) {
   const href = link.getAttribute('href');
@@ -28,28 +31,28 @@ const sidebarTemplate = `<aside class="sidebar">
     <span class="wordmark-track" aria-hidden="true"><span>nikkitian</span><span>nikkitian</span></span>
   </a>
   <nav class="project-nav" aria-label="Projects" tabindex="0">
-    <a href="gallery-inventory.html">Onishi Gallery Inventory Management System</a>
-    <a href="creative-coding.html">Creative Coding Website</a>
-    <a href="sound-design.html">Sound Design</a>
-    <a href="potty-training.html">Potty Training</a>
-    <a href="making-out-with-your-pet.html">Making Out with Your Pet</a>
-    <a href="a-sorry-place.html">A Sorry Place</a>
-    <a href="vermilion.html">Vermilion</a>
-    <a href="frankenstein.html">Frankenstein</a>
-    <a href="four-seasons.html">Four Seasons</a>
-    <a href="picnic.html">Picnic</a>
-    <a href="dangled-dreams.html">Dangled Dreams</a>
-    <a href="stranded.html">Stranded</a>
-    <a href="zhu-instagram.html">Zhu’s Instagram Post</a>
-    <a href="the-best-thing-i-could-have.html">The Best Thing I Could Have</a>
-    <a href="my-body-when-i-walk.html">My Body When I Walk</a>
-    <a href="branding-mabvi.html">Branding for MABVI</a>
-    <a href="atayal-zine.html">Tattoo in Atayal</a>
-    <a href="water-zine.html">The Story of Water</a>
-    <a href="kira.html">Kira - Visual Novel</a>
-    <a href="paradox.html">Paradox - First-Person Puzzle Game</a>
-    <a href="call-of-nature.html">Call of Nature - Immersive Exhibition</a>
-    <a href="memo.html">Memo - Point-and-Click Puzzle Game</a>
+    <a href="projects/web-creative-technology/gallery-inventory/gallery-inventory.html">Onishi Gallery Inventory Management System</a>
+    <a href="projects/web-creative-technology/creative-coding/creative-coding.html">Creative Coding Website</a>
+    <a href="projects/sound-design/sound-design.html">Sound Design</a>
+    <a href="projects/game-design/potty-training/potty-training.html">Potty Training</a>
+    <a href="projects/game-design/making-out-with-your-pet/making-out-with-your-pet.html">Making Out with Your Pet</a>
+    <a href="projects/game-design/a-sorry-place/a-sorry-place.html">A Sorry Place</a>
+    <a href="projects/graphic-visual/vermilion/vermilion.html">Vermilion</a>
+    <a href="projects/fine-arts/frankenstein/frankenstein.html">Frankenstein</a>
+    <a href="projects/game-design/four-seasons/four-seasons.html">Four Seasons</a>
+    <a href="projects/fine-arts/picnic/picnic.html">Picnic</a>
+    <a href="projects/fine-arts/dangled-dreams/dangled-dreams.html">Dangled Dreams</a>
+    <a href="projects/fine-arts/stranded/stranded.html">Stranded</a>
+    <a href="projects/fine-arts/zhu-instagram/zhu-instagram.html">Zhu’s Instagram Post</a>
+    <a href="projects/fine-arts/the-best-thing-i-could-have/the-best-thing-i-could-have.html">The Best Thing I Could Have</a>
+    <a href="projects/fine-arts/my-body-when-i-walk/my-body-when-i-walk.html">My Body When I Walk</a>
+    <a href="projects/graphic-visual/branding-mabvi/branding-mabvi.html">Branding for MABVI</a>
+    <a href="projects/graphic-visual/atayal-zine/atayal-zine.html">Tattoo in Atayal</a>
+    <a href="projects/graphic-visual/water-zine/water-zine.html">The Story of Water</a>
+    <a href="projects/game-design/kira/kira.html">Kira - Visual Novel</a>
+    <a href="projects/game-design/paradox/paradox.html">Paradox - First-Person Puzzle Game</a>
+    <a href="projects/game-design/call-of-nature/call-of-nature.html">Call of Nature - Immersive Exhibition</a>
+    <a href="projects/game-design/memo/memo.html">Memo - Point-and-Click Puzzle Game</a>
   </nav>
   <nav class="sidebar-footer" aria-label="About and social links">
     <a href="about.html">About</a>
@@ -106,9 +109,10 @@ function renderNavigation(element, template) {
   if (category === 'graphic-visual-design' || category === 'visual-design' || category === 'branding-marketing') category = 'graphic-visual';
   const links = element.querySelectorAll('a[href]');
   for (const link of links) {
+    link.href = new URL(link.getAttribute('href'), siteRoot).href;
     const matchesCategory = link.hasAttribute('data-category')
       && new URL(link.href).searchParams.get('category') === category;
-    if (link.getAttribute('href') === currentPage || matchesCategory) {
+    if (new URL(link.href).pathname === window.location.pathname || matchesCategory) {
       // The wordmark is a home link, not an active navigation item.
       if (!link.classList.contains('wordmark')) {
         link.setAttribute('aria-current', 'page');

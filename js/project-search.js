@@ -30,6 +30,10 @@ export function filterProjects(projects, query = '', category = '') {
     }
   }
   return matches.sort((a, b) => {
+    if (category === 'Graphic & Visual') {
+      const posterOrder = Number(b.lightbox === 'posters') - Number(a.lightbox === 'posters');
+      if (posterOrder) return posterOrder;
+    }
     const aYear = latestYear(a);
     const bYear = latestYear(b);
     // Undated work stays below every dated project, including in Game Design.

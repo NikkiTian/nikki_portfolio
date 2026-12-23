@@ -3,16 +3,16 @@
     "id": "gallery-inventory",
     "title": "Onishi Gallery Inventory Management System",
     "category": "Web & Creative Technology",
-    "url": "gallery-inventory.html",
-    "image": "GalleryInventoryWeb/Laptop-Mockup-Graphics-725081-1.jpg",
+    "url": "projects/web-creative-technology/gallery-inventory/gallery-inventory.html",
+    "image": "projects/web-creative-technology/gallery-inventory/Laptop-Mockup-Graphics-725081-1.jpg",
     "year": "2026"
   },
   {
     "id": "creative-coding",
     "title": "Creative Coding Website",
     "category": "Web & Creative Technology",
-    "url": "creative-coding.html",
-    "image": "CreativeCodingWebsite/main.png",
+    "url": "projects/web-creative-technology/creative-coding/creative-coding.html",
+    "image": "projects/web-creative-technology/creative-coding/main.png",
     "year": "2024-2026"
   },
   {
@@ -20,7 +20,7 @@
     "title": "Untitled",
     "category": "Web & Creative Technology",
     "url": "https://nikkitian.github.io/Critical-Comp-Profile/within_and_without_illusion/index.html",
-    "image": "Courseworks/Untitled%2C%202024.png",
+    "image": "projects/web-creative-technology/untitled/Untitled,%202024.png",
     "year": "2024"
   },
   {
@@ -28,7 +28,7 @@
     "title": "love you, jimmy",
     "category": "Web & Creative Technology",
     "url": "https://nikkitian.github.io/Critical-Comp-Profile/portrait_jimmy/jimmy.html",
-    "image": "Courseworks/love%20you%2C%20jimmy%2C%202023.png",
+    "image": "projects/web-creative-technology/love-you-jimmy/love%20you,%20jimmy,%202023.png",
     "year": "2023"
   },
   {
@@ -36,7 +36,7 @@
     "title": "Hotline",
     "category": "Web & Creative Technology",
     "url": "https://nikkitian.github.io/Critical-Comp-Profile/StockMarket/index.html",
-    "image": "Courseworks/Hotline%2C%202025.png",
+    "image": "projects/web-creative-technology/hotline/Hotline,%202025.png",
     "year": "2025"
   },
   {
@@ -44,7 +44,7 @@
     "title": "Experimental Camera",
     "category": "Web & Creative Technology",
     "url": "https://nikkitian.github.io/Critical-Comp-Profile/ExperimentalCamera/index.html",
-    "image": "CreativeCodingWebsite/-2025-04-27-175347.png",
+    "image": "projects/web-creative-technology/experimental-camera/-2025-04-27-175347.png",
     "year": "2024"
   },
   {
@@ -52,15 +52,15 @@
     "title": "Beer Quiz",
     "category": "Web & Creative Technology",
     "url": "https://nikkitian.github.io/Critical-Comp-Profile/BeerQuiz/index.html",
-    "image": "CreativeCodingWebsite/-2025-04-27-175104.png",
+    "image": "projects/web-creative-technology/beer-quiz/-2025-04-27-175104.png",
     "year": "2024"
   },
   {
     "id": "frankenstein",
     "title": "Frankenstein",
     "category": "Fine Arts",
-    "url": "frankenstein.html",
-    "image": "frankenstein/DSC05635.jpg",
+    "url": "projects/fine-arts/frankenstein/frankenstein.html",
+    "image": "projects/fine-arts/frankenstein/DSC05635.jpg",
     "year": "2024"
   },
   {
@@ -68,8 +68,8 @@
     "title": "a thousand plateau",
     "year": "2023",
     "category": "Fine Arts",
-    "url": "Courseworks/a%20thousand%20plateau,%202023.jfif",
-    "image": "Courseworks/a%20thousand%20plateau,%202023.jfif",
+    "url": "projects/fine-arts/a-thousand-plateau/a%20thousand%20plateau,%202023.jfif",
+    "image": "projects/fine-arts/a-thousand-plateau/a%20thousand%20plateau,%202023.jfif",
     "lightbox": "a-thousand-plateau"
   },
   {
@@ -77,8 +77,8 @@
     "title": "有爱平和",
     "year": "2023",
     "category": "Fine Arts",
-    "url": "Courseworks/有爱平和_2023.png",
-    "image": "Courseworks/有爱平和_2023.png",
+    "url": "projects/fine-arts/you-ai-ping-he/%E6%9C%89%E7%88%B1%E5%B9%B3%E5%92%8C_2023.png",
+    "image": "projects/fine-arts/you-ai-ping-he/%E6%9C%89%E7%88%B1%E5%B9%B3%E5%92%8C_2023.png",
     "lightbox": "you-ai-ping-he"
   },
   {
@@ -86,32 +86,32 @@
     "title": "Hand Accessory Design",
     "year": "2023",
     "category": "Fine Arts",
-    "url": "Courseworks/Hand%20Accessory%20Design,%202023.jpg",
-    "image": "Courseworks/Hand%20Accessory%20Design,%202023.jpg",
+    "url": "projects/fine-arts/hand-accessory-design/Hand%20Accessory%20Design,%202023.jpg",
+    "image": "projects/fine-arts/hand-accessory-design/Hand%20Accessory%20Design,%202023.jpg",
     "lightbox": "hand-accessory-design"
   },
   {
     "id": "desecration",
     "title": "Desecration",
     "category": "Sound Design",
-    "url": "sound-design.html#desecration-title",
-    "image": "soundscapes/Desecration_Preview.jpg",
+    "url": "projects/sound-design/sound-design.html#desecration-title",
+    "image": "projects/sound-design/desecration/Desecration_Preview.jpg",
     "year": "2026"
   },
   {
     "id": "farmers-room",
     "title": "Farmer’s Room",
     "category": "Sound Design",
-    "url": "sound-design.html#farmers-room-title",
-    "image": "soundscapes/IMG_9863-b07fefa5f94d3d35-1024x779.jpg",
+    "url": "projects/sound-design/sound-design.html#farmers-room-title",
+    "image": "projects/sound-design/farmers-room/IMG_9863-b07fefa5f94d3d35-1024x779.jpg",
     "year": "2024"
   },
   {
     "id": "a-sudden",
     "title": "A Sudden",
     "category": "Sound Design",
-    "url": "sound-design.html#a-sudden-title",
-    "image": "soundscapes/-1024x711.jpg",
+    "url": "projects/sound-design/sound-design.html#a-sudden-title",
+    "image": "projects/sound-design/a-sudden/-1024x711.jpg",
     "year": "2024"
   },
   {
@@ -119,7 +119,7 @@
     "title": "A Cat in Space",
     "category": "Game Design",
     "url": "https://nikkitian.itch.io/i-fixed-a-game",
-    "image": "Games/A%20Cat%20in%20Space%2C%202024.jpg",
+    "image": "projects/game-design/a-cat-in-space/A%20Cat%20in%20Space,%202024.jpg",
     "year": "2024"
   },
   {
@@ -127,7 +127,7 @@
     "title": "A Spider Named Spike",
     "category": "Game Design",
     "url": "https://nikkitian.itch.io/a-spider-named-spike",
-    "image": "Games/A%20Spider%20Named%20Spike%2C%202025.png",
+    "image": "projects/game-design/a-spider-named-spike/A%20Spider%20Named%20Spike,%202025.png",
     "year": "2025"
   },
   {
@@ -136,7 +136,7 @@
     "year": "2025",
     "category": "Game Design",
     "url": "https://newazure.itch.io/answer-sheet",
-    "image": "Games/Answer%20Sheet.png"
+    "image": "projects/game-design/answer-sheet/Answer%20Sheet.png"
   },
   {
     "id": "closing-time7112005",
@@ -144,14 +144,14 @@
     "year": "2025",
     "category": "Game Design",
     "url": "https://nikkitian.itch.io/closingtime7112005",
-    "image": "Games/Closing%20Time7112005.png"
+    "image": "projects/game-design/closing-time7112005/Closing%20Time7112005.png"
   },
   {
     "id": "fallen-angels",
     "title": "Fallen Angels",
     "category": "Game Design",
     "url": "https://nikkitian.itch.io/fallen-angels",
-    "image": "Games/Fallen%20Angels%2C%202025.jpg",
+    "image": "projects/game-design/fallen-angels/Fallen%20Angels,%202025.jpg",
     "year": "2025"
   },
   {
@@ -159,7 +159,7 @@
     "title": "Make Your Own Funeral Ring",
     "category": "Game Design",
     "url": "https://nikkitian.itch.io/make-your-own-funeral-ring",
-    "image": "Games/Make%20Your%20Own%20Funeral%20Ring%2C%202025.jpg",
+    "image": "projects/game-design/make-your-own-funeral-ring/Make%20Your%20Own%20Funeral%20Ring,%202025.jpg",
     "year": "2025"
   },
   {
@@ -167,7 +167,7 @@
     "title": "Moving Out",
     "category": "Game Design",
     "url": "https://nikkitian.github.io/Critical-Comp-Profile/Moving_Out/index.html",
-    "image": "Games/Moving%20Out%2C%202025.png",
+    "image": "projects/game-design/moving-out/Moving%20Out,%202025.png",
     "year": "2025"
   },
   {
@@ -175,7 +175,7 @@
     "title": "Phil's Magic House",
     "category": "Game Design",
     "url": "https://nikkitian.itch.io/phils-magic-house",
-    "image": "Games/Phil's%20Magic%20House%2C%202025.png",
+    "image": "projects/game-design/phils-magic-house/Phil's%20Magic%20House,%202025.png",
     "year": "2025"
   },
   {
@@ -183,7 +183,7 @@
     "title": "Soul",
     "category": "Game Design",
     "url": "https://www.gmhub.com/game/496",
-    "image": "Games/Soul%2C%202021.png",
+    "image": "projects/game-design/soul/Soul,%202021.png",
     "year": "2021"
   },
   {
@@ -191,119 +191,119 @@
     "title": "Wheel Pong",
     "category": "Game Design",
     "url": "https://nikkitian.itch.io/wheel-pong",
-    "image": "Games/Wheel%20Pong%2C%202025.png",
+    "image": "projects/game-design/wheel-pong/Wheel%20Pong,%202025.png",
     "year": "2025"
   },
   {
     "id": "potty-training",
     "title": "Potty Training",
     "category": "Game Design",
-    "url": "potty-training.html",
-    "image": "Games/Potty%20Training%2C%202025/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-20%20174515.jpg",
+    "url": "projects/game-design/potty-training/potty-training.html",
+    "image": "projects/game-design/potty-training/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-20%20174515.jpg",
     "year": "2025"
   },
   {
     "id": "making-out-with-your-pet",
     "title": "Making Out with Your Pet",
     "category": "Game Design",
-    "url": "making-out-with-your-pet.html",
-    "image": "MakingOutPet/title.png",
+    "url": "projects/game-design/making-out-with-your-pet/making-out-with-your-pet.html",
+    "image": "projects/game-design/making-out-with-your-pet/title.png",
     "year": "2025"
   },
   {
     "id": "a-sorry-place",
     "title": "A Sorry Place",
     "category": "Game Design",
-    "url": "a-sorry-place.html",
-    "image": "A%20Sorry%20Place/4.png",
+    "url": "projects/game-design/a-sorry-place/a-sorry-place.html",
+    "image": "projects/game-design/a-sorry-place/4.png",
     "year": "2025"
   },
   {
     "id": "four-seasons",
     "title": "Four Seasons",
     "category": "Game Design",
-    "url": "four-seasons.html",
-    "image": "Four%20Seasons/car-1.png",
+    "url": "projects/game-design/four-seasons/four-seasons.html",
+    "image": "projects/game-design/four-seasons/car-1.png",
     "year": "2024"
   },
   {
     "id": "picnic",
     "title": "Picnic",
     "category": "Fine Arts",
-    "url": "picnic.html",
-    "image": "Picnic/thumb.jpg",
+    "url": "projects/fine-arts/picnic/picnic.html",
+    "image": "projects/fine-arts/picnic/thumb.jpg",
     "year": "2024"
   },
   {
     "id": "dangled-dreams",
     "title": "Dangled Dreams",
     "category": "Fine Arts",
-    "url": "dangled-dreams.html",
-    "image": "Dangled%20Dreams/1.jpg",
+    "url": "projects/fine-arts/dangled-dreams/dangled-dreams.html",
+    "image": "projects/fine-arts/dangled-dreams/1.jpg",
     "year": "2024"
   },
   {
     "id": "stranded",
     "title": "Stranded",
     "category": "Fine Arts",
-    "url": "stranded.html",
-    "image": "Stranded/1.jpg",
+    "url": "projects/fine-arts/stranded/stranded.html",
+    "image": "projects/fine-arts/stranded/1.jpg",
     "year": "2024"
   },
   {
     "id": "zhu-instagram",
     "title": "Zhu’s Instagram Post",
     "category": "Fine Arts",
-    "url": "zhu-instagram.html",
-    "image": "zhu%20shan/1.jpeg",
+    "url": "projects/fine-arts/zhu-instagram/zhu-instagram.html",
+    "image": "projects/fine-arts/zhu-instagram/1.jpeg",
     "year": "2024"
   },
   {
     "id": "the-best-thing-i-could-have",
     "title": "The Best Thing I Could Have",
     "category": "Fine Arts",
-    "url": "the-best-thing-i-could-have.html",
-    "image": "best%20thing%20fish/overview.jpg",
+    "url": "projects/fine-arts/the-best-thing-i-could-have/the-best-thing-i-could-have.html",
+    "image": "projects/fine-arts/the-best-thing-i-could-have/overview.jpg",
     "year": "2023"
   },
   {
     "id": "my-body-when-i-walk",
     "title": "My Body When I Walk",
     "category": "Fine Arts",
-    "url": "my-body-when-i-walk.html",
-    "image": "my%20body/1.png",
+    "url": "projects/fine-arts/my-body-when-i-walk/my-body-when-i-walk.html",
+    "image": "projects/fine-arts/my-body-when-i-walk/1.png",
     "year": "2023"
   },
   {
     "id": "kira",
     "title": "Kira - Visual Novel",
     "category": "Game Design",
-    "url": "kira.html",
-    "image": "Game%20Concepts/Kira/prev.jfif",
+    "url": "projects/game-design/kira/kira.html",
+    "image": "projects/game-design/kira/prev.jfif",
     "year": "2022"
   },
   {
     "id": "paradox",
     "title": "Paradox - First-Person Puzzle Game",
     "category": "Game Design",
-    "url": "paradox.html",
-    "image": "Game%20Concepts/Paradox/prev.jpg",
+    "url": "projects/game-design/paradox/paradox.html",
+    "image": "projects/game-design/paradox/prev.jpg",
     "year": "2022"
   },
   {
     "id": "call-of-nature",
     "title": "Call of Nature - Immersive Exhibition",
     "category": "Game Design",
-    "url": "call-of-nature.html",
-    "image": "Game%20Concepts/Call%20of%20Nature/prev.jpg",
+    "url": "projects/game-design/call-of-nature/call-of-nature.html",
+    "image": "projects/game-design/call-of-nature/prev.jpg",
     "year": "2022"
   },
   {
     "id": "memo",
     "title": "Memo - Point-and-Click Puzzle Game",
     "category": "Game Design",
-    "url": "memo.html",
-    "image": "Game%20Concepts/Memo/prev.png",
+    "url": "projects/game-design/memo/memo.html",
+    "image": "projects/game-design/memo/prev.png",
     "year": "2021"
   },
   {
@@ -311,31 +311,31 @@
     "title": "Branding for MABVI",
     "category": "Graphic & Visual",
     "year": "2023",
-    "url": "branding-mabvi.html",
-    "image": "Branding/MABVI/7.png"
+    "url": "projects/graphic-visual/branding-mabvi/branding-mabvi.html",
+    "image": "projects/graphic-visual/branding-mabvi/7.png"
   },
   {
     "id": "poster-1",
     "title": "Poster Design",
     "category": "Graphic & Visual",
-    "url": "Branding/poster1.png",
-    "image": "Branding/poster1.png",
+    "url": "projects/graphic-visual/poster-1/poster1.png",
+    "image": "projects/graphic-visual/poster-1/poster1.png",
     "lightbox": "posters"
   },
   {
     "id": "poster-2",
     "title": "Poster Design",
     "category": "Graphic & Visual",
-    "url": "Branding/poster2.jpg",
-    "image": "Branding/poster2.jpg",
+    "url": "projects/graphic-visual/poster-2/poster2.jpg",
+    "image": "projects/graphic-visual/poster-2/poster2.jpg",
     "lightbox": "posters"
   },
   {
     "id": "poster-3",
     "title": "Poster Design",
     "category": "Graphic & Visual",
-    "url": "Branding/poster3.jpg",
-    "image": "Branding/poster3.jpg",
+    "url": "projects/graphic-visual/poster-3/poster3.jpg",
+    "image": "projects/graphic-visual/poster-3/poster3.jpg",
     "lightbox": "posters"
   },
   {
@@ -343,24 +343,24 @@
     "title": "Vermilion",
     "year": "2025",
     "category": "Graphic & Visual",
-    "url": "vermilion.html",
-    "image": "Branding/Vermilion/2.jpg"
+    "url": "projects/graphic-visual/vermilion/vermilion.html",
+    "image": "projects/graphic-visual/vermilion/2.jpg"
   },
   {
     "id": "atayal-zine",
     "year": "2023",
     "title": "Tattoo in Atayal",
     "category": "Graphic & Visual",
-    "url": "atayal-zine.html",
-    "image": "Zines/Atayal/1.jpg"
+    "url": "projects/graphic-visual/atayal-zine/atayal-zine.html",
+    "image": "projects/graphic-visual/atayal-zine/1.jpg"
   },
   {
     "id": "water-zine",
     "year": "2023",
     "title": "The Story of Water",
     "category": "Graphic & Visual",
-    "url": "water-zine.html",
-    "image": "Zines/Water/1.jpg"
+    "url": "projects/graphic-visual/water-zine/water-zine.html",
+    "image": "projects/graphic-visual/water-zine/1.jpg"
   },
   {
     "id": "dazzling",
@@ -368,14 +368,14 @@
     "year": "2024",
     "category": "Graphic & Visual",
     "url": "https://nikkitian.itch.io/dazzling",
-    "image": "Courseworks/Dazzling_2024.jpg"
+    "image": "projects/graphic-visual/dazzling/Dazzling_2024.jpg"
   },
   {
     "id": "sketch-1",
     "title": "Sketch 1",
     "category": "Graphic & Visual",
-    "url": "sketches/1.jpg",
-    "image": "sketches/1.jpg",
+    "url": "projects/graphic-visual/sketches/1.jpg",
+    "image": "projects/graphic-visual/sketches/1.jpg",
     "hideTitle": true,
     "lightbox": "sketches"
   },
@@ -383,8 +383,8 @@
     "id": "sketch-2",
     "title": "Sketch 2",
     "category": "Graphic & Visual",
-    "url": "sketches/2.jpg",
-    "image": "sketches/2.jpg",
+    "url": "projects/graphic-visual/sketches/2.jpg",
+    "image": "projects/graphic-visual/sketches/2.jpg",
     "hideTitle": true,
     "lightbox": "sketches"
   },
@@ -392,8 +392,8 @@
     "id": "sketch-3",
     "title": "Sketch 3",
     "category": "Graphic & Visual",
-    "url": "sketches/3.jpg",
-    "image": "sketches/3.jpg",
+    "url": "projects/graphic-visual/sketches/3.jpg",
+    "image": "projects/graphic-visual/sketches/3.jpg",
     "hideTitle": true,
     "lightbox": "sketches"
   },
@@ -401,8 +401,8 @@
     "id": "sketch-4",
     "title": "Sketch 4",
     "category": "Graphic & Visual",
-    "url": "sketches/4.jpg",
-    "image": "sketches/4.jpg",
+    "url": "projects/graphic-visual/sketches/4.jpg",
+    "image": "projects/graphic-visual/sketches/4.jpg",
     "hideTitle": true,
     "lightbox": "sketches"
   },
@@ -410,8 +410,8 @@
     "id": "sketch-5",
     "title": "Sketch 5",
     "category": "Graphic & Visual",
-    "url": "sketches/5.jpg",
-    "image": "sketches/5.jpg",
+    "url": "projects/graphic-visual/sketches/5.jpg",
+    "image": "projects/graphic-visual/sketches/5.jpg",
     "hideTitle": true,
     "lightbox": "sketches"
   },
@@ -419,8 +419,8 @@
     "id": "sketch-6",
     "title": "Sketch 6",
     "category": "Graphic & Visual",
-    "url": "sketches/6.jpg",
-    "image": "sketches/6.jpg",
+    "url": "projects/graphic-visual/sketches/6.jpg",
+    "image": "projects/graphic-visual/sketches/6.jpg",
     "hideTitle": true,
     "lightbox": "sketches"
   },
@@ -428,8 +428,8 @@
     "id": "sketch-7",
     "title": "Sketch 7",
     "category": "Graphic & Visual",
-    "url": "sketches/7.jpeg",
-    "image": "sketches/7.jpeg",
+    "url": "projects/graphic-visual/sketches/7.jpeg",
+    "image": "projects/graphic-visual/sketches/7.jpeg",
     "hideTitle": true,
     "lightbox": "sketches"
   },
@@ -437,8 +437,8 @@
     "id": "sketch-8",
     "title": "Sketch 8",
     "category": "Graphic & Visual",
-    "url": "sketches/8.jpg",
-    "image": "sketches/8.jpg",
+    "url": "projects/graphic-visual/sketches/8.jpg",
+    "image": "projects/graphic-visual/sketches/8.jpg",
     "hideTitle": true,
     "lightbox": "sketches"
   }
