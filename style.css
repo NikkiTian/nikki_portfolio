@@ -154,7 +154,6 @@ a:focus-visible {
   overflow-y: auto;
   overflow-x: hidden;
   overscroll-behavior-y: contain;
-  gap: 16px;
   margin: 48px var(--sidebar-inset) 0;
   padding: 6px;
   scrollbar-width: none;
@@ -190,7 +189,7 @@ a:focus-visible {
   width: 16px;
   transform: translateX(-50%);
   z-index: 21;
-  cursor: col-resize;
+  cursor: url("cursor_arrow.png") 50 50, col-resize;
   touch-action: none;
 }
 .sidebar-divider::after {
@@ -212,7 +211,7 @@ a:focus-visible {
   display: none;
 }
 .sidebar-resizing, .sidebar-resizing * {
-  cursor: col-resize !important;
+  cursor: url("cursor_arrow.png") 50 50, col-resize !important;
   user-select: none !important;
 }
 main {
@@ -620,7 +619,7 @@ h2 {
 .mobile-wordmark, .mobile-social-links {
   display: none;
 }
-@media (max-width: 650px) {
+@media (max-width: 1000px) {
   .mobile-wordmark {
     display: block;
     width: 100%;
@@ -906,23 +905,11 @@ site-sidebar, site-navigation {
   flex: 0 1 auto;
 }
 @media (max-width: 1000px) {
-  .work-page .sidebar {
-    position: static;
-    width: 100%;
-    max-height: 100svh;
+  .sidebar, .sidebar-divider {
+    display: none;
   }
-  .work-page .wordmark {
-    max-width: 280px;
-  }
-  .work-page .project-nav {
-    margin-top: 24px;
-  }
-  .work-page .sidebar-footer {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 12px 20px;
-    padding-top: 24px;
-    padding-bottom: 24px;
+  main {
+    margin-left: 0;
   }
   .work-page .project-page, .work-page .project-index {
     margin-left: 0;

@@ -1,6 +1,7 @@
 import { loadProjects } from './project-data.js';
 import { filterProjects } from './project-search.js';
 import { createOptions, createCard, readCategoryTags } from './project-view.js';
+import { mountMouseGame } from './mouse-game.js';
 
 const form = document.querySelector('#explore-controls');
 const fields = document.querySelector('#explore-fields');
@@ -20,6 +21,7 @@ pagination.className = 'project-pagination';
 pagination.setAttribute('aria-label', 'Project pages');
 pagination.hidden = true;
 results.after(pagination);
+mountMouseGame();
 status.tabIndex = -1;
 let projects = [];
 await customElements.whenDefined('site-navigation');

@@ -1,3 +1,27 @@
+// Only external web links open new tabs, including dynamically added cards.
+function openLinkInNewTab(link) {
+  const href = link.getAttribute('href');
+  if (!href) return;
+  const url = new URL(link.href);
+  if (['http:', 'https:'].includes(url.protocol) && url.origin !== window.location.origin) {
+    link.target = '_blank';
+    link.relList.add('noopener');
+  } else {
+    link.removeAttribute('target');
+  }
+}
+function updateLinkTargets(root) {
+  if (root.matches?.('a[href]')) openLinkInNewTab(root);
+  root.querySelectorAll?.('a[href]').forEach(openLinkInNewTab);
+}
+updateLinkTargets(document);
+new MutationObserver(records => {
+  for (const record of records) {
+    if (record.type === 'attributes') openLinkInNewTab(record.target);
+    else record.addedNodes.forEach(updateLinkTargets);
+  }
+}).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['href'] });
+
 // Shared navigation markup. Edit these templates to update every page.
 const sidebarTemplate = `<aside class="sidebar">
   <a class="wordmark" href="index.html" aria-label="nikkitian, home">
@@ -220,6 +244,7 @@ function showViewerImage(index) {
 }
 document.addEventListener('click', event => {
   const link = event.target.closest('a[data-lightbox]');
+  if (link?.target === '_blank') return;
   if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   if (typeof HTMLDialogElement === 'undefined') return;
   event.preventDefault();

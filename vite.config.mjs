@@ -7,7 +7,7 @@ const root = dirname(fileURLToPath(import.meta.url));
 const preserved = [
   '.nojekyll', // Let GitHub Pages serve image names that start with an underscore.
   'main bg.png',
-  'components.js', 'art-slideshow.js', 'style.css', 'headshot.png', 'mouseLogo_Blue_noBG.ico', 'cursor.png',
+  'components.js', 'art-slideshow.js', 'style.css', 'headshot.png', 'mouseLogo_Blue_noBG.ico', 'cursor.png', 'cursor_arrow.png',
   'CreativeCodingWebsite', 'GalleryInventoryWeb', 'diatype-font-family',
   'frankenstein', 'soundscapes', 'MakingOutPet', 'A Sorry Place', 'Four Seasons',
   'Picnic', 'Dangled Dreams', 'Stranded', 'zhu shan', 'best thing fish', 'my body',

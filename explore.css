@@ -54,6 +54,13 @@
   background-repeat: no-repeat;
   background-position: right 12px center;
 }
+.explore-page :is(#project-search, #project-category) {
+  border-color: transparent;
+}
+.explore-page :is(#project-search, #project-category):focus-visible {
+  outline: 2px solid var(--pink);
+  outline-offset: 3px;
+}
 .explore-page :is(input, select, button):focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 3px;
@@ -76,6 +83,40 @@
 }
 .project-pagination[hidden] {
   display: none;
+}
+.sidebar-game-footer {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  margin-top: auto;
+  padding: 16px var(--sidebar-inset) 32px;
+}
+.sidebar-game-footer .sidebar-footer {
+  margin: 0;
+  padding: 0;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 2px;
+}
+.sidebar-game-footer .mouse-game {
+  transform: translateX(27px);
+  margin: 0;
+  width: 100%;
+  min-width: 0;
+  max-width: 360px;
+  justify-self: end;
+}
+.mouse-game canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  touch-action: manipulation;
+}
+.mouse-game canvas:focus-visible {
+  outline: 2px solid var(--pink);
+  outline-offset: 3px;
 }
 .project-pagination button {
   min-width: 44px;
