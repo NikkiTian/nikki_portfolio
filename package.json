@@ -1,11 +1,13 @@
 {
   "devDependencies": {
+    "sharp": "^0.35.6",
     "vite": "^8.4.0"
   },
   "name": "nikki_portfolio",
   "version": "1.0.0",
   "description": "HTML, CSS, and JavaScript portfolio with asynchronous project search and a Vite production build.",
   "scripts": {
+    "images:preview": "node scripts/generate-previews.mjs",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"

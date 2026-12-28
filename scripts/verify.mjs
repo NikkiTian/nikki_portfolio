@@ -39,13 +39,19 @@ const html = files.filter(file => file.endsWith('.html'));
 for (const file of html) {
   checked.add('/' + file);
   for (const match of read(file).matchAll(/\b(?:href|src|poster)=["']([^"']+)["']/g)) check(match[1], file);
+  for (const match of read(file).matchAll(/<img\b[^>]*data-original-src="([^"]+)"[^>]*>/g)) {
+    const preview = match[0].match(/\ssrc="([^"]+)"/)?.[1];
+    assert.ok(preview && preview !== match[1] && preview.endsWith('.webp'), `Missing preview: ${file}`);
+    check(match[1], file);
+    check(preview, file);
+  }
 }
 for (const file of files.filter(file => file.endsWith('.css'))) {
   for (const match of read(file).matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/g)) check(match[1].trim(), file);
 }
 for (const match of read('components.js').matchAll(/href="([^"]+)"/g)) check(match[1], 'index.html');
 const projects = JSON.parse(read('data/projects.json'));
-for (const project of projects) for (const key of ['url', 'image']) if (project[key]) check(project[key], 'index.html');
+for (const project of projects) for (const key of ['url', 'image', 'preview']) if (project[key]) check(project[key], 'index.html');
 const routes = JSON.parse(read('data/legacy-routes.json'));
 for (const [old, destination] of Object.entries(routes)) {
   check(destination, 'index.html');

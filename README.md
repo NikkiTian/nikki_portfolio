@@ -26,3 +26,14 @@ serves these redirects during development and generates them in `dist` on build.
 Redirects preserve query strings and section anchors.
 
 Run `npm run build`, then `node scripts/verify.mjs dist` to check the built files.
+
+After adding or replacing project images, run `npm run images:preview`.
+This generates WebP previews (maximum 960px on either side, quality 72) in
+each image folder's `previews/` directory and updates project HTML and card
+metadata. Commit the generated previews with those changes. Original files
+and full-size lightbox links are retained. `data-original-src` records the
+source for regenerating HTML previews; `image` retains the card's original
+and `preview` supplies its smaller display image. Animated GIFs and SVGs are
+left as supplied. Both local development and static builds use the previews.
+All root and project HTML pages are included. Images after the first use lazy
+loading unless a loading preference is already set; previews decode asynchronously.

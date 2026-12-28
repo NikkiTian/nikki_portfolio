@@ -40,7 +40,7 @@ export function createCard(document, project) {
   if (project.image) {
     const image = document.createElement('img');
     image.className = 'project-thumbnail';
-    image.src = project.image;
+    image.src = project.preview || project.image;
     image.alt = project.title;
     image.loading = 'lazy';
     link.append(image);
